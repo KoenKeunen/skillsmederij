@@ -1,3 +1,11 @@
+---
+name: korte-samenvatting
+title: Korte samenvatting
+theme: samenvatten
+theme_title: Samenvatten
+short_description: Vat een tekst samen in ongeveer 5% van het aantal woorden van de originele tekst. Voor teksten onder ongeveer 200 woorden geldt een oplossing van maximaal één zin.
+---
+
 # Korte samenvatting
 
 Deze skill maakt een bondige samenvatting van ongeveer 5% van het aantal woorden van de originele tekst. Bij een tekst van minder dan ongeveer 200 woorden legt de skill uit dat 5% niet zinvol is en geeft zij een samenvatting van maximaal één zin.
@@ -9,6 +17,8 @@ Deze skill maakt een bondige samenvatting van ongeveer 5% van het aantal woorden
 **Vooraf:** de skill vraagt vóór het samenvatten naar de beoogde lezer, de gewenste toon en de gewenste outputvorm. Zij start pas nadat alle ontbrekende antwoorden bekend zijn.
 
 **Specifiek:** de samenvatting bevat alleen de kern van de tekst.
+
+**Output:** Een bondige Nederlandstalige samenvatting van ongeveer 5% van het originele woordenaantal, of maximaal één zin bij een zeer korte bron.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/korte-samenvatting).
 

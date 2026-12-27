@@ -1,3 +1,11 @@
+---
+name: pptx-generator
+title: Pptx-generator
+theme: presenteren
+theme_title: Presenteren
+short_description: Maakt een compacte presentatie met de belangrijkste data en hoofdlijnen. Geen volle slides of automatische afbeeldingen; wel Nederlandse beeldplaceholders.
+---
+
 # Pptx-generator
 
 Deze skill maakt een overzichtelijke presentatie met de belangrijkste data en hoofdlijnen uit een tekstdocument of spreadsheet. De slides blijven compact en een eventuele lege PowerPoint-template bepaalt de opmaak en layout.

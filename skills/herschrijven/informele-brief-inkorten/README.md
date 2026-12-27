@@ -1,3 +1,11 @@
+---
+name: informele-brief-inkorten
+title: Informele brief inkorten
+theme: herschrijven
+theme_title: Herschrijven
+short_description: Maakt een informele brief korter en behoudt alle informatie die essentieel is voor de lezer. Weglatingen worden kort benoemd.
+---
+
 # Informele brief inkorten
 
 Deze skill kort een informele brief in voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden. Essentiële informatie voor de lezer blijft behouden; de output vermeldt kort wat eventueel is weggelaten.
@@ -9,6 +17,8 @@ Deze skill kort een informele brief in voor de opgegeven doelgroep en stijl. De 
 **Vooraf:** de skill vraagt altijd naar de doelgroep, de gewenste stijl (bijvoorbeeld neutraal, vriendelijk of zakelijk) en de gewenste outputvorm. Een vraag wordt alleen overgeslagen als het antwoord expliciet in hetzelfde bericht staat. De skill start pas nadat de benodigde context bekend is.
 
 **Werkwijze:** de skill analyseert eerst de aanhef, afsluiting, alinea-indeling, opmaak en toon van de brief en past de tekst daarna aan op de doelgroep en stijl.
+
+**Output:** Een kortere informele brief in het Nederlands met behoud van alle essentiële informatie, plus een korte vermelding van weglatingen.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/informele-brief-inkorten).
 

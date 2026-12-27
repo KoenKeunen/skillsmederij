@@ -1,3 +1,11 @@
+---
+name: formele-brief-inkorten
+title: Formele brief inkorten
+theme: herschrijven
+theme_title: Herschrijven
+short_description: Kort een formele brief in zonder essentiële informatie te verliezen. De output vermeldt kort wat eventueel is weggelaten.
+---
+
 # Formele brief inkorten
 
 Deze skill kort een formele brief in voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden. Essentiële informatie voor de lezer blijft behouden; de output vermeldt kort wat eventueel is weggelaten.
@@ -9,6 +17,8 @@ Deze skill kort een formele brief in voor de opgegeven doelgroep en stijl. De aa
 **Vooraf:** de skill vraagt altijd naar de doelgroep, de gewenste stijl (bijvoorbeeld neutraal, vriendelijk of zakelijk) en de gewenste outputvorm. Een vraag wordt alleen overgeslagen als het antwoord expliciet in hetzelfde bericht staat. De skill start pas nadat de benodigde context bekend is.
 
 **Werkwijze:** de skill analyseert eerst de aanhef, afsluiting, alinea-indeling, opmaak en toon van de brief en past de tekst daarna aan op de doelgroep en stijl.
+
+**Output:** Een ingekorte formele brief in het Nederlands met behoud van essentiële informatie, plus een korte vermelding van wat is weggelaten.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/formele-brief-inkorten).
 

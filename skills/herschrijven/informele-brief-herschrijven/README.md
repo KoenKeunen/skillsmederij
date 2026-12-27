@@ -1,3 +1,11 @@
+---
+name: informele-brief-herschrijven
+title: Informele brief herschrijven
+theme: herschrijven
+theme_title: Herschrijven
+short_description: Herschrijft een informele brief met behoud van aanhef, afsluiting en structuur. Toon en woordkeuze worden afgestemd op de lezer.
+---
+
 # Informele brief herschrijven
 
 Deze skill herschrijft een informele brief voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden.
@@ -9,6 +17,8 @@ Deze skill herschrijft een informele brief voor de opgegeven doelgroep en stijl.
 **Vooraf:** de skill vraagt altijd naar de doelgroep, de gewenste stijl (bijvoorbeeld neutraal, vriendelijk of zakelijk) en de gewenste outputvorm. Een vraag wordt alleen overgeslagen als het antwoord expliciet in hetzelfde bericht staat. De skill start pas nadat de benodigde context bekend is.
 
 **Werkwijze:** de skill analyseert eerst de aanhef, afsluiting, alinea-indeling, opmaak en toon van de brief en past de tekst daarna aan op de doelgroep en stijl.
+
+**Output:** Een herschreven informele brief in het Nederlands, afgestemd op de lezer en gewenste toon, met behoud van de briefstructuur.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/informele-brief-herschrijven).
 

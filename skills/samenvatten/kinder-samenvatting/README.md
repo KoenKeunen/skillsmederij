@@ -1,3 +1,11 @@
+---
+name: kinder-samenvatting
+title: Kinder-samenvatting
+theme: samenvatten
+theme_title: Samenvatten
+short_description: Maakt een samenvatting die volledig is afgestemd op de exacte leeftijd van het kind. Woordkeuze, zinslengte en uitleg veranderen met de leeftijd.
+---
+
 # Kinder-samenvatting
 
 Deze skill maakt een samenvatting die volledig is afgestemd op de exacte leeftijd van het kind. Taalgebruik, zinslengte, woordkeuze en uitleg worden daarop aangepast.
@@ -11,6 +19,8 @@ Deze skill maakt een samenvatting die volledig is afgestemd op de exacte leeftij
 **Specifiek:** de skill vraagt altijd naar de exacte leeftijd. Een tekst voor een kind van 10 jaar verschilt sterk van een tekst voor een kind van 15 jaar; oudere kinderen krijgen geen kinderachtige taal en jongere kinderen geen te complexe zinnen.
 
 **Altijd vragen:** de exacte leeftijd van het kind wordt altijd gevraagd, ook als al bekend is dat de samenvatting voor een kind is.
+
+**Output:** Een Nederlandstalige samenvatting waarvan taalgebruik, zinslengte, woordkeuze en uitleg passen bij de opgegeven leeftijd van het kind.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/kinder-samenvatting).
 

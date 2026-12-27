@@ -1,3 +1,11 @@
+---
+name: financiele-trends
+title: Financiële trends
+theme: analyseren
+theme_title: Analyseren
+short_description: Analyseert financiële trends en opvallende afwijkingen in één of meer pdf-, pptx- en xlsx-bestanden. Elke trend krijgt een bronvermelding.
+---
+
 # Financiële trends
 
 Deze skill analyseert financiële trends in één of meer databestanden en rapporteert ook alle gesignaleerde cijfers die afwijken van de trendlijn, zoals een eenmalig sterke kostenstijging of -daling. Elke gerapporteerde trend en afwijking krijgt een herleidbare bronvermelding.

@@ -1,3 +1,11 @@
+---
+name: gedetailleerde-samenvatting
+title: Gedetailleerde samenvatting
+theme: samenvatten
+theme_title: Samenvatten
+short_description: Vat een tekst samen in ongeveer 20% van het aantal woorden van de originele tekst. Hoofdzaken en belangrijke details blijven behouden.
+---
+
 # Gedetailleerde samenvatting
 
 Deze skill maakt een gedetailleerde samenvatting van ongeveer 20% van het aantal woorden van de originele tekst. De hoofdzaken en belangrijkste details blijven behouden in een overzichtelijke structuur.
@@ -9,6 +17,8 @@ Deze skill maakt een gedetailleerde samenvatting van ongeveer 20% van het aantal
 **Vooraf:** de skill vraagt vóór het samenvatten naar de beoogde lezer, de gewenste toon en de gewenste outputvorm. Zij start pas nadat alle ontbrekende antwoorden bekend zijn.
 
 **Specifiek:** deze skill is geschikt wanneer je meer context en onderbouwing nodig hebt dan bij een korte samenvatting.
+
+**Output:** Een gestructureerde Nederlandstalige samenvatting van ongeveer 20% van het originele woordenaantal, met hoofdzaken en belangrijke details.
 
 **Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/gedetailleerde-samenvatting).
 

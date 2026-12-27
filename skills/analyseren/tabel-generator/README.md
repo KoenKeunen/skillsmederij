@@ -1,3 +1,11 @@
+---
+name: tabel-generator
+title: Tabel-generator
+theme: analyseren
+theme_title: Analyseren
+short_description: Maakt een compacte tabel met de belangrijkste cijfers uit een document. Kolommen, vergelijkingen en tijdvak worden vooraf expliciet afgesproken.
+---
+
 # Tabel-generator
 
 Deze skill maakt een compacte tabel met de belangrijkste cijfers uit een inhoudelijk document. Kolommen, vergelijkingen en tijdvak worden vooraf expliciet afgestemd.
