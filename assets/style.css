@@ -277,6 +277,21 @@ p {
 .slider-card {
   flex: 0 0 calc(25% - 0.75rem);
   scroll-snap-align: start;
+  cursor: pointer;
+}
+
+.slider-card.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+/* Skill-switcher: met JS één skill tegelijk; zonder JS alles onder elkaar */
+.js-active .docs-skill {
+  display: none;
+}
+
+.js-active .docs-skill.active {
+  display: block;
 }
 
 .slider-card p {

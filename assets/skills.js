@@ -126,17 +126,6 @@
     return div.innerHTML;
   }
 
-  // === Installatie-tabel HTML (gedeeld) ===
-  function getInstallTableHtml() {
-    return '<div class="table-wrap"><table><thead><tr><th>Chatapp</th><th>Copy-paste-installatie-instructie</th></tr></thead><tbody>' +
-      '<tr><td>Claude (claude.ai)</td><td>Download de zip van deze skill en upload hem via <strong>Customize &gt; Skills &gt; Upload skill</strong> (of <strong>Settings &gt; Features &gt; Custom Skills</strong>).</td></tr>' +
-      '<tr><td>ChatGPT (Business/Enterprise/Edu)</td><td>Ga naar <strong>Plugins &gt; Skills &gt; Add &gt; Upload from your computer</strong> en upload de zip. Voor Free/Plus/Pro: plak de inhoud van SKILL.md in een Project of via Custom Instructions.</td></tr>' +
-      '<tr><td>Gemini (web)</td><td>Ga naar <a href="https://gemini.google.com">gemini.google.com</a> &gt; <strong>Customize &gt; Skills &gt; Create &gt; Upload</strong> en upload de .zip of SKILL.md.</td></tr>' +
-      '<tr><td>Microsoft 365 Copilot</td><td>Ga in Copilot naar <strong>Plugins &gt; Add &gt; Upload</strong> en upload de .zip of SKILL.md.</td></tr>' +
-      '<tr><td>Mistral Vibe (Le Chat)</td><td>Ga naar <strong>Context &gt; Skills &gt; New Skill</strong>, plak de inhoud van SKILL.md en klik op <strong>Create Skill</strong>.</td></tr>' +
-      '</tbody></table></div>';
-  }
-
   // === Slider card HTML voor subpagina's ===
   function renderSliderCard(skill) {
     return '<article class="skill-card slider-card">' +
@@ -170,12 +159,6 @@
       '</header>' +
       '<ul class="detail-list">' + detailsHtml + '</ul>' +
       '<p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>' +
-      '<section class="install-block">' +
-      '<h3>Installeren in je chatbot</h3>' +
-      getInstallTableHtml() +
-      '<h4>Gebruik je een coding-agent of CLI?</h4>' +
-      '<pre><code>' + escapeHtml(skill.cliCommand) + '</code></pre>' +
-      '</section>' +
       '</section>';
   }
 
@@ -216,9 +199,76 @@
     updateArrows();
   }
 
+  // === Skill-switcher: toon één skill tegelijk ===
+  function initSkillSwitcher() {
+    var sections = document.querySelectorAll('.docs-skill');
+    if (sections.length === 0) return;
+
+    // Zonder JS blijft alles zichtbaar; met JS tonen we één skill tegelijk.
+    document.documentElement.classList.add('js-active');
+
+    function showSkill(name, updateHash) {
+      // Verse lookup zodat dit ook na dynamisch verversen werkt
+      var sections = document.querySelectorAll('.docs-skill');
+      var found = false;
+      sections.forEach(function (s) {
+        var isActive = s.id === name;
+        s.classList.toggle('active', isActive);
+        if (isActive) found = true;
+      });
+      if (!found) return;
+
+      // Markeer de bijbehorende slider-kaart
+      document.querySelectorAll('.slider-card').forEach(function (card) {
+        var link = card.querySelector('a[href^="#"]');
+        card.classList.toggle('active', !!link && link.getAttribute('href') === '#' + name);
+      });
+
+      if (updateHash && window.location.hash !== '#' + name) {
+        history.pushState(null, '', '#' + name);
+      }
+    }
+
+    function skillFromHash() {
+      var name = window.location.hash.replace('#', '');
+      return document.getElementById(name) ? name : null;
+    }
+
+    // Klik op een slider-kaart → toon die skill
+    var track = document.querySelector('.slider-track');
+    if (track) {
+      track.addEventListener('click', function (event) {
+        var card = event.target.closest('.slider-card');
+        if (!card) return;
+        var link = card.querySelector('a[href^="#"]');
+        if (!link) return;
+        event.preventDefault();
+        showSkill(link.getAttribute('href').substring(1), true);
+      });
+    }
+
+    // Terug/vooruit en handmatige hash-wijzigingen
+    window.addEventListener('popstate', function () {
+      var name = skillFromHash();
+      if (name) showSkill(name, false);
+    });
+    window.addEventListener('hashchange', function () {
+      var name = skillFromHash();
+      if (name) showSkill(name, false);
+    });
+
+    // Start: skill uit de URL, anders de eerste
+    var initial = skillFromHash() || (sections[0] && sections[0].id);
+    if (initial) showSkill(initial, false);
+
+    // Beschikbaar maken voor verversing na dynamisch laden
+    window.skillsmederijShowSkill = showSkill;
+  }
+
   // === Docs pagina: ververs slidebalk en skill details ===
   function initDocsPage(theme) {
     initSlider();
+    initSkillSwitcher();
     fetchSkillsByTheme(theme).then(function (skills) {
       if (skills.length === 0) return; // Fallback: statische HTML blijft
 
@@ -239,6 +289,18 @@
       });
 
       if (sliderUpdate) sliderUpdate();
+
+      // Toon na verversing opnieuw de juiste skill (hash of eerste)
+      if (window.skillsmederijShowSkill) {
+        var hashName = window.location.hash.replace('#', '');
+        var target = (hashName && document.getElementById(hashName)) ? hashName : null;
+        if (!target) {
+          var firstSection = document.querySelector('.docs-skill');
+          target = firstSection && firstSection.id;
+        }
+        if (target) window.skillsmederijShowSkill(target, false);
+      }
+
       console.log('Skillsmederij: ' + skills.length + ' skills geladen van GitHub');
     }).catch(function (err) {
       console.warn('Skillsmederij: dynamisch laden mislukt, statische fallback actief', err);
