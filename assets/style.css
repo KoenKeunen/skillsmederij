@@ -275,6 +275,11 @@ p {
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   padding-block: 0.25rem;
+  /* Ruimte aan de zijkanten zodat rand en shadow van de buitenste
+     kaarten niet door de scroll-container worden afgekapt.
+     De negatieve margin houdt de kaarten op dezelfde plek. */
+  padding-inline: 4px;
+  margin-inline: -4px;
   scrollbar-width: thin;
 }
 
