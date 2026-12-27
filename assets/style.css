@@ -221,6 +221,10 @@ p {
   color: var(--muted);
 }
 
+.theme-heading > p {
+  font-style: italic;
+}
+
 .theme-heading .button {
   flex-shrink: 0;
 }
