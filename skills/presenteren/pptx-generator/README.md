@@ -10,7 +10,7 @@ short_description: Maakt een compacte presentatie met de belangrijkste data en h
 
 Deze skill maakt een overzichtelijke presentatie met de belangrijkste data en hoofdlijnen uit een tekstdocument of spreadsheet. De slides blijven compact en een eventuele lege PowerPoint-template bepaalt de opmaak en layout.
 
-AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 **Invoer:** een tekstdocument (txt, docx, pdf of md) of een spreadsheet (xlsx of csv) met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx is alleen toegestaan als opmaaktemplate. Bij een presentatie als bron vermeldt de skill welke bronformaten wel werken.
 

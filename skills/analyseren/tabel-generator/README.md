@@ -10,7 +10,7 @@ short_description: Maakt een compacte tabel met de belangrijkste cijfers uit een
 
 Deze skill maakt een compacte tabel met de belangrijkste cijfers uit een inhoudelijk document. Kolommen, vergelijkingen en tijdvak worden vooraf expliciet afgestemd.
 
-AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 **Invoer:** Word (docx), pdf, Excel (xlsx of csv) of een ander inhoudelijk document met cijfers dat de chatapp kan lezen. Bij niet-ondersteunde invoer of een document zonder bruikbare cijfers vermeldt de skill welke formaten wel werken.
 

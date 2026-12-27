@@ -10,7 +10,7 @@ short_description: Kort een formele brief in zonder essentiële informatie te ve
 
 Deze skill kort een formele brief in voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden. Essentiële informatie voor de lezer blijft behouden; de output vermeldt kort wat eventueel is weggelaten.
 
-AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 **Invoer:** alleen tekstbestanden in de formaten txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund. Bij een ander bestandsformaat meldt de skill welke formaten wel werken.
 

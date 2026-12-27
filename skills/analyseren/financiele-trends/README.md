@@ -10,7 +10,7 @@ short_description: Analyseert financiële trends en opvallende afwijkingen in é
 
 Deze skill analyseert financiële trends in één of meer databestanden en rapporteert ook alle gesignaleerde cijfers die afwijken van de trendlijn, zoals een eenmalig sterke kostenstijging of -daling. Elke gerapporteerde trend en afwijking krijgt een herleidbare bronvermelding.
 
-AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 **Invoer:** cijfermatige data uit één of meerdere pdf-, pptx- en xlsx-bestanden, ook tegelijk aan te leveren. Kale tekst zonder cijfers wordt niet geaccepteerd. Bij niet-ondersteunde invoer vermeldt de skill dat pdf, pptx en xlsx met cijfermatige data wel werken.
 

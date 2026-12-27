@@ -169,7 +169,7 @@
       '</div>' +
       '</header>' +
       '<ul class="detail-list">' + detailsHtml + '</ul>' +
-      '<p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.</p>' +
+      '<p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>' +
       '<section class="install-block">' +
       '<h3>Installeren in je chatbot</h3>' +
       getInstallTableHtml() +
