@@ -10,7 +10,7 @@ short_description: Vat een tekst samen in ongeveer 5% van het aantal woorden van
 
 Deze skill maakt een bondige samenvatting van ongeveer 5% van het aantal woorden van de originele tekst. Bij een tekst van minder dan ongeveer 200 woorden legt de skill uit dat 5% niet zinvol is en geeft zij een samenvatting van maximaal één zin.
 
-Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
 
 **Invoer:** alleen tekstbestanden in de formaten txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund. Bij een ander bestandsformaat meldt de skill welke formaten wel werken.
 

@@ -169,7 +169,7 @@
       '</div>' +
       '</header>' +
       '<ul class="detail-list">' + detailsHtml + '</ul>' +
-      '<p class="language-rule">Alle gegenereerde output van elke skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.</p>' +
+      '<p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.</p>' +
       '<section class="install-block">' +
       '<h3>Installeren in je chatbot</h3>' +
       getInstallTableHtml() +

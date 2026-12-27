@@ -10,7 +10,7 @@ short_description: Maakt een samenvatting die volledig is afgestemd op de exacte
 
 Deze skill maakt een samenvatting die volledig is afgestemd op de exacte leeftijd van het kind. Taalgebruik, zinslengte, woordkeuze en uitleg worden daarop aangepast.
 
-Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.
+AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Maar jij als expert bent altijd zelf verantwoordelijk voor de inhoudelijke redactie en feitencontrole.
 
 **Invoer:** alleen tekstbestanden in de formaten txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund. Bij een ander bestandsformaat meldt de skill welke formaten wel werken.
 
