@@ -11,9 +11,7 @@ Alle gegenereerde output van elke skill is Nederlandstalig, ongeacht de taal van
 | Skill | Werking |
 |---|---|
 | [Formele brief herschrijven](skills/herschrijven/formele-brief-herschrijven/README.md) | Herschrijft een formele brief voor de gekozen doelgroep en stijl, met behoud van aanhef, afsluiting, opmaak en structuur. |
-| [Formele brief inkorten](skills/herschrijven/formele-brief-inkorten/README.md) | Kort een formele brief in zonder essentiële informatie te verliezen en vermeldt wat is weggelaten. |
 | [Informele brief herschrijven](skills/herschrijven/informele-brief-herschrijven/README.md) | Herschrijft een informele brief met behoud van de herkenbare briefstructuur en stemt de tekst af op lezer en stijl. |
-| [Informele brief inkorten](skills/herschrijven/informele-brief-inkorten/README.md) | Maakt een informele brief korter en behoudt alle informatie die essentieel is voor de lezer. |
 
 ### Samenvatten
 
@@ -22,6 +20,8 @@ Alle gegenereerde output van elke skill is Nederlandstalig, ongeacht de taal van
 | [Korte samenvatting](skills/samenvatten/korte-samenvatting/README.md) | Vat een tekst samen in ongeveer 5% van het aantal woorden van de originele tekst, met een oplossing van maximaal één zin voor zeer korte teksten. |
 | [Gedetailleerde samenvatting](skills/samenvatten/gedetailleerde-samenvatting/README.md) | Vat een tekst samen in ongeveer 20% van het aantal woorden van de originele tekst, met hoofdzaken en belangrijke details. |
 | [Kinder-samenvatting](skills/samenvatten/kinder-samenvatting/README.md) | Stemt een samenvatting volledig af op de exacte leeftijd van het kind. |
+| [Formele brief inkorten](skills/samenvatten/formele-brief-inkorten/README.md) | Kort een formele brief in zonder essentiële informatie te verliezen en vermeldt wat is weggelaten. |
+| [Informele brief inkorten](skills/samenvatten/informele-brief-inkorten/README.md) | Maakt een informele brief korter en behoudt alle informatie die essentieel is voor de lezer. |
 
 ### Analyseren
 

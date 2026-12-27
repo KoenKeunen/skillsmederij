@@ -1,14 +1,14 @@
 ---
-name: informele-brief-inkorten
-title: Informele brief inkorten
-theme: herschrijven
-theme_title: Herschrijven
-short_description: Maakt een informele brief korter en behoudt alle informatie die essentieel is voor de lezer. Weglatingen worden kort benoemd.
+name: formele-brief-inkorten
+title: Formele brief inkorten
+theme: samenvatten
+theme_title: Samenvatten
+short_description: Kort een formele brief in zonder essentiële informatie te verliezen. De output vermeldt kort wat eventueel is weggelaten.
 ---
 
-# Informele brief inkorten
+# Formele brief inkorten
 
-Deze skill kort een informele brief in voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden. Essentiële informatie voor de lezer blijft behouden; de output vermeldt kort wat eventueel is weggelaten.
+Deze skill kort een formele brief in voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden. Essentiële informatie voor de lezer blijft behouden; de output vermeldt kort wat eventueel is weggelaten.
 
 Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.
 
@@ -18,9 +18,9 @@ Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van
 
 **Werkwijze:** de skill analyseert eerst de aanhef, afsluiting, alinea-indeling, opmaak en toon van de brief en past de tekst daarna aan op de doelgroep en stijl.
 
-**Output:** Een kortere informele brief in het Nederlands met behoud van alle essentiële informatie, plus een korte vermelding van weglatingen.
+**Output:** Een ingekorte formele brief in het Nederlands met behoud van essentiële informatie, plus een korte vermelding van wat is weggelaten.
 
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/informele-brief-inkorten).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/formele-brief-inkorten).
 
 ## Installeren in je chatbot
 
@@ -35,12 +35,12 @@ Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van
 ## Gebruik je een coding-agent of CLI?
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill informele-brief-inkorten --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief-inkorten --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
 ```
 
 Of installeer direct vanuit deze repository:
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill informele-brief-inkorten -y
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief-inkorten -y
 ```
 
