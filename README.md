@@ -1,6 +1,6 @@
 # Skillsmederij
 
-Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat tien skills in drie thema's: herschrijven, samenvatten en analyseren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini en Microsoft Copilot en voor coding-agents met CLI-ondersteuning.
+Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat tien skills in drie thema's: herschrijven, samenvatten en analyseren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot en Mistral Vibe (Le Chat) en voor coding-agents met CLI-ondersteuning.
 
 **Universele taalregel:** alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
 
@@ -39,19 +39,24 @@ Download eerst de zip van de gewenste skill via de skill-README of de [landingsp
 
 | Chatapp | Copy-paste-installatie-instructie |
 |---|---|
-| Claude (claude.ai, betaald plan) | Download de zip van deze skill en upload hem via Settings > Capabilities > Custom Skills > Upload. |
-| ChatGPT (web/desktop, Work-tab, Business/Edu) | Ga naar Plugins > Skills > Toevoegen > Upload from your computer en upload de zip. Of deel de skill binnen je workspace via Skills > (•••) > Share. |
-| Gemini (Enterprise, web) | Ga in de webchat naar Skills > + > Upload skill en upload de .zip of .md. |
-| Microsoft 365 Copilot | Ga in Copilot naar Plugins > Add > Upload (of laat Copilot de skill aanmaken). Voor distributie in je organisatie: verpak de skill als plugin via Work IQ Dev Tools. |
+| Claude (claude.ai) | Download de zip van deze skill en upload hem via **Customize > Skills > Upload skill** (of **Settings > Features > Custom Skills**). |
+| ChatGPT (Business/Enterprise/Edu) | Ga naar **Plugins > Skills > Add > Upload from your computer** en upload de zip. Voor Free/Plus/Pro: plak de inhoud van SKILL.md in een Project of via Custom Instructions. |
+| Gemini (web) | Ga naar [gemini.google.com](https://gemini.google.com) > **Customize > Skills > Create > Upload** en upload de .zip of SKILL.md. |
+| Microsoft 365 Copilot | Ga in Copilot naar **Plugins > Add > Upload** en upload de .zip of SKILL.md. |
+| Mistral Vibe (Le Chat) | Ga naar **Context > Skills > New Skill**, plak de inhoud van SKILL.md en klik op **Create Skill**. |
 
 ## Gebruik je een coding-agent of CLI?
 
-Vervang `<skillnaam>` door de mapnaam van de gewenste skill en kies bij het eerste commando een ondersteunde agent.
+Vervang `<skillnaam>` door de mapnaam van de gewenste skill.
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill <skillnaam> --agent <claude-code|codex|gemini-cli|github-copilot>
-gemini skills install https://github.com/KoenKeunen/skillsmederij
-gh skill install KoenKeunen/skillsmederij <skillnaam>
+npx -y skills add KoenKeunen/skillsmederij --skill <skillnaam> --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
+```
+
+Of installeer direct zonder agent-specificatie (detecteert automatisch):
+
+```bash
+npx -y skills add KoenKeunen/skillsmederij --skill <skillnaam> -y
 ```
 
 Voor lokale CLI-agents kun je een skill-map ook kopiëren volgens de instructies in [.agents/README.md](.agents/README.md).

@@ -16,15 +16,21 @@ Deze skill kort een formele brief in voor de opgegeven doelgroep en stijl. De aa
 
 | Chatapp | Copy-paste-installatie-instructie |
 |---|---|
-| Claude (claude.ai, betaald plan) | Download de zip van deze skill en upload hem via Settings > Capabilities > Custom Skills > Upload. |
-| ChatGPT (web/desktop, Work-tab, Business/Edu) | Ga naar Plugins > Skills > Toevoegen > Upload from your computer en upload de zip. Of deel de skill binnen je workspace via Skills > (•••) > Share. |
-| Gemini (Enterprise, web) | Ga in de webchat naar Skills > + > Upload skill en upload de .zip of .md. |
-| Microsoft 365 Copilot | Ga in Copilot naar Plugins > Add > Upload (of laat Copilot de skill aanmaken). Voor distributie in je organisatie: verpak de skill als plugin via Work IQ Dev Tools. |
+| Claude (claude.ai) | Download de zip van deze skill en upload hem via **Customize > Skills > Upload skill** (of **Settings > Features > Custom Skills**). |
+| ChatGPT (Business/Enterprise/Edu) | Ga naar **Plugins > Skills > Add > Upload from your computer** en upload de zip. Voor Free/Plus/Pro: plak de inhoud van SKILL.md in een Project of via Custom Instructions. |
+| Gemini (web) | Ga naar [gemini.google.com](https://gemini.google.com) > **Customize > Skills > Create > Upload** en upload de .zip of SKILL.md. |
+| Microsoft 365 Copilot | Ga in Copilot naar **Plugins > Add > Upload** en upload de .zip of SKILL.md. |
+| Mistral Vibe (Le Chat) | Ga naar **Context > Skills > New Skill**, plak de inhoud van SKILL.md en klik op **Create Skill**. |
 
 ## Gebruik je een coding-agent of CLI?
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill formele-brief-inkorten --agent <claude-code|codex|gemini-cli|github-copilot>
-gemini skills install https://github.com/KoenKeunen/skillsmederij
-gh skill install KoenKeunen/skillsmederij formele-brief-inkorten
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief-inkorten --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
 ```
+
+Of installeer direct vanuit deze repository:
+
+```bash
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief-inkorten -y
+```
+
