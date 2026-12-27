@@ -30,3 +30,7 @@ Do not start the analysis until all missing context is known. Ask for the target
 7. Add the following exact Dutch disclaimer to the output:
 
    AI-gegenereerd: AI kan fouten maken; de maker is als expert zelf verantwoordelijk voor de inhoudelijke controle.
+
+## Final language check
+
+Before showing any output to the user, review the entire output text one final time for correct Dutch. This check covers all visible text: headings, body text, tables, slide text, placeholders, explanations, and disclaimers. Correct every spelling, grammar, word-choice, and sentence-structure error so the final output is flawless Dutch. Only show the output to the user after this check is complete; never deliver unchecked text.

@@ -34,3 +34,7 @@ Ask for every missing answer and wait before starting. Skip a question only when
 5. Adapt vocabulary, sentence length, word choice, and explanations fully to that exact age. A text for a 10-year-old must differ substantially from one for a 15-year-old.
 6. Do not use childish language for older children and do not use overly complex sentences for younger children.
 7. Deliver the summary and any explanation entirely in Dutch, regardless of the source language.
+
+## Final language check
+
+Before showing any output to the user, review the entire output text one final time for correct Dutch. This check covers all visible text: headings, body text, tables, slide text, placeholders, explanations, and disclaimers. Correct every spelling, grammar, word-choice, and sentence-structure error so the final output is flawless Dutch. Only show the output to the user after this check is complete; never deliver unchecked text.

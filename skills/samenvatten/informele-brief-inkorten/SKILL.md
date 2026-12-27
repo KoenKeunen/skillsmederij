@@ -34,3 +34,7 @@ Skip a question only when the user explicitly provided that answer in the same m
 5. Briefly state in the Dutch output what non-essential content was omitted, if anything.
 6. Preserve the original salutation, closing, formatting, paragraph structure, and overall letter structure. Use the analyzed tone as the baseline and adapt it only as needed for the requested style and audience.
 7. Deliver the complete result in Dutch, even when the source letter is in another language.
+
+## Final language check
+
+Before showing any output to the user, review the entire output text one final time for correct Dutch. This check covers all visible text: headings, body text, tables, slide text, placeholders, explanations, and disclaimers. Correct every spelling, grammar, word-choice, and sentence-structure error so the final output is flawless Dutch. Only show the output to the user after this check is complete; never deliver unchecked text.

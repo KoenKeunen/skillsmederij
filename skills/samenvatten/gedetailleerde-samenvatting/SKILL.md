@@ -33,3 +33,7 @@ Ask for every missing answer and wait before starting. Skip a question only when
 4. Count the words in the original text and aim for a Dutch summary of approximately 20% of that word count.
 5. Retain the main points and the most important details, organized in a clear structure that suits the requested output form.
 6. Deliver the summary and any explanation entirely in Dutch, regardless of the source language.
+
+## Final language check
+
+Before showing any output to the user, review the entire output text one final time for correct Dutch. This check covers all visible text: headings, body text, tables, slide text, placeholders, explanations, and disclaimers. Correct every spelling, grammar, word-choice, and sentence-structure error so the final output is flawless Dutch. Only show the output to the user after this check is complete; never deliver unchecked text.

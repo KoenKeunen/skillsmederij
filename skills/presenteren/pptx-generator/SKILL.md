@@ -40,3 +40,7 @@ If it is unclear whether the user works in Google Slides or Gemini, ask. Wait fo
    AI-gegenereerd: AI kan fouten maken; de maker is als expert zelf verantwoordelijk voor de inhoudelijke controle.
 
 8. Deliver a standard .pptx file by default. In a Google Slides or Gemini environment, deliver the Google Slides format or clear Google Slides instructions instead of a pptx file.
+
+## Final language check
+
+Before showing any output to the user, review the entire output text one final time for correct Dutch. This check covers all visible text: headings, body text, tables, slide text, placeholders, explanations, and disclaimers. Correct every spelling, grammar, word-choice, and sentence-structure error so the final output is flawless Dutch. Only show the output to the user after this check is complete; never deliver unchecked text.
