@@ -10,7 +10,7 @@ short_description: Maakt een compacte tabel met de belangrijkste cijfers uit een
 
 Deze skill maakt een compacte tabel met de belangrijkste cijfers uit een inhoudelijk document. Kolommen, vergelijkingen en tijdvak worden vooraf expliciet afgestemd.
 
-Alle gegenereerde output van deze skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
+Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Frans, in het Engels of in een andere taal levert dus altijd een Nederlandstalig resultaat op.
 
 **Invoer:** Word (docx), pdf, Excel (xlsx of csv) of een ander inhoudelijk document met cijfers dat de chatapp kan lezen. Bij niet-ondersteunde invoer of een document zonder bruikbare cijfers vermeldt de skill welke formaten wel werken.
 
