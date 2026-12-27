@@ -201,27 +201,23 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 1.5rem;
   margin-bottom: 1.2rem;
   padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--line);
 }
 
+.theme-heading > div {
+  flex-shrink: 0;
+}
+
 .theme-heading p {
-  max-width: 650px;
+  flex: 1;
   margin: 0;
   color: var(--muted);
 }
 
-.theme-heading-side {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.6rem;
-  max-width: 650px;
-}
-
-.theme-heading-side .button {
+.theme-heading .button {
   flex-shrink: 0;
 }
 
@@ -408,10 +404,6 @@ code {
   .theme-heading {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .theme-heading-side {
-    align-items: flex-start;
   }
 
   .header-inner {
