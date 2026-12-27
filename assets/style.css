@@ -234,11 +234,9 @@ p {
   color: var(--muted);
 }
 
-.skill-card .install-hint {
+.skill-card .button {
   margin-top: auto;
-  padding-top: 0.8rem;
-  font-size: 0.9rem;
-  border-top: 1px solid var(--line);
+  align-self: flex-start;
 }
 
 .card-actions {
@@ -273,11 +271,6 @@ p {
 .button.secondary:hover {
   color: var(--surface);
   background: var(--accent-dark);
-}
-
-.text-link {
-  font-size: 0.92rem;
-  font-weight: 650;
 }
 
 .docs-skill {
