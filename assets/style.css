@@ -166,6 +166,10 @@ h3 {
   font-size: 1.2rem;
 }
 
+#installeren > h3 {
+  margin-top: 1.75rem;
+}
+
 h4 {
   margin: 1.5rem 0 0.6rem;
   font-size: 1.05rem;
