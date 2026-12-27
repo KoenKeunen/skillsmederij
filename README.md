@@ -2,7 +2,7 @@
 
 Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat skills in vier thema's: herschrijven, samenvatten, analyseren en presenteren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot en Mistral Vibe (Le Chat) en voor coding-agents met CLI-ondersteuning.
 
-Alle gegenereerde output van elke skill is Nederlandstalig, ongeacht de taal van de input. Input in het Frans, in het Engels of in een andere taal levert dus altijd een Nederlandstalig resultaat op.
+Alle gegenereerde output van elke skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.
 
 ## Thema's en skills
 

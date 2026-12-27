@@ -10,7 +10,7 @@ short_description: Maakt een compacte presentatie met de belangrijkste data en h
 
 Deze skill maakt een overzichtelijke presentatie met de belangrijkste data en hoofdlijnen uit een tekstdocument of spreadsheet. De slides blijven compact en een eventuele lege PowerPoint-template bepaalt de opmaak en layout.
 
-Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Frans, in het Engels of in een andere taal levert dus altijd een Nederlandstalig resultaat op.
+Alle gegenereerde output van deze skill is Nederlandstalig, ongeacht de taal van de input. Input in het Engels of in andere talen levert dus altijd een Nederlandstalig resultaat op.
 
 **Invoer:** een tekstdocument (txt, docx, pdf of md) of een spreadsheet (xlsx of csv) met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx is alleen toegestaan als opmaaktemplate. Bij een presentatie als bron vermeldt de skill welke bronformaten wel werken.
 
