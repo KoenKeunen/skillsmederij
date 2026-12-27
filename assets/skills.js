@@ -210,7 +210,9 @@
         var grid = section.querySelector('.card-grid');
         if (!grid) return;
 
-        var html = byTheme[theme].map(renderSkillCard).join('');
+        // Maximaal 8 skills per thema op de hoofdpagina (2 rijen van 4);
+        // de rest is te zien via de "Alle skills" knop naar de themapagina.
+        var html = byTheme[theme].slice(0, 8).map(renderSkillCard).join('');
         grid.innerHTML = html;
       });
 
