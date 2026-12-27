@@ -10,7 +10,7 @@ short_description: Herschrijft een formele brief voor de gekozen doelgroep en st
 
 Deze skill herschrijft een formele brief voor de opgegeven doelgroep en stijl. De aanhef, afsluiting, opmaak, alinea-indeling en structuur van de originele brief blijven behouden.
 
-**Universele taalregel:** alle gegenereerde output van deze skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
+Alle gegenereerde output van deze skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
 
 **Invoer:** alleen tekstbestanden in de formaten txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund. Bij een ander bestandsformaat meldt de skill welke formaten wel werken.
 

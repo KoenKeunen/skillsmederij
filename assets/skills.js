@@ -181,7 +181,7 @@
       '</div>' +
       '</header>' +
       '<ul class="detail-list">' + detailsHtml + '</ul>' +
-      '<p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>' +
+      '<p class="language-rule">Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>' +
       '<section class="install-block">' +
       '<h3>Installeren in je chatbot</h3>' +
       getInstallTableHtml() +

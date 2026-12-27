@@ -10,7 +10,7 @@ short_description: Analyseert financiële trends en opvallende afwijkingen in é
 
 Deze skill analyseert financiële trends in één of meer databestanden en rapporteert ook alle gesignaleerde cijfers die afwijken van de trendlijn, zoals een eenmalig sterke kostenstijging of -daling. Elke gerapporteerde trend en afwijking krijgt een herleidbare bronvermelding.
 
-**Universele taalregel:** alle gegenereerde output van deze skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
+Alle gegenereerde output van deze skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
 
 **Invoer:** cijfermatige data uit één of meerdere pdf-, pptx- en xlsx-bestanden, ook tegelijk aan te leveren. Kale tekst zonder cijfers wordt niet geaccepteerd. Bij niet-ondersteunde invoer vermeldt de skill dat pdf, pptx en xlsx met cijfermatige data wel werken.
 
