@@ -105,18 +105,6 @@
       });
   }
 
-  // Alle skills ophalen
-  function fetchAllSkills() {
-    return Promise.all(SKILLS.map(function (skill) {
-      return fetchSkill(skill).catch(function (err) {
-        console.warn('Kon skill niet laden: ' + skill.name, err);
-        return null;
-      });
-    })).then(function (results) {
-      return results.filter(function (r) { return r !== null; });
-    });
-  }
-
   // Specifieke skills ophalen (voor docs pagina's)
   function fetchSkillsByTheme(theme) {
     var themeSkills = SKILLS.filter(function (s) { return s.theme === theme; });
@@ -149,12 +137,12 @@
       '</tbody></table></div>';
   }
 
-  // === Skill card HTML voor hoofdpagina ===
-  function renderSkillCard(skill) {
-    return '<article class="skill-card">' +
+  // === Slider card HTML voor subpagina's ===
+  function renderSliderCard(skill) {
+    return '<article class="skill-card slider-card">' +
       '<h3>' + escapeHtml(skill.title) + '</h3>' +
       '<p>' + escapeHtml(skill.shortDescription) + '</p>' +
-      '<a class="button" href="docs/' + skill.theme + '.html#' + skill.name + '">Installeer deze skill</a>' +
+      '<a class="button" href="#' + skill.name + '">Ga naar deze skill</a>' +
       '</article>';
   }
 
@@ -191,47 +179,56 @@
       '</section>';
   }
 
-  // === Hoofdpagina: ververs skill cards ===
-  function initIndexPage() {
-    fetchAllSkills().then(function (skills) {
-      if (skills.length === 0) return; // Fallback: statische HTML blijft
+  // === Slidebalk: pijlen, scrollen en state ===
+  var sliderUpdate = null;
 
-      // Groepeer per thema
-      var byTheme = {};
-      skills.forEach(function (skill) {
-        if (!byTheme[skill.theme]) byTheme[skill.theme] = [];
-        byTheme[skill.theme].push(skill);
-      });
+  function initSlider() {
+    var slider = document.querySelector('.skill-slider');
+    if (!slider) return;
+    var track = slider.querySelector('.slider-track');
+    var prev = slider.querySelector('.slider-prev');
+    var next = slider.querySelector('.slider-next');
+    if (!track || !prev || !next) return;
 
-      // Vervang elke card-grid inhoud
-      Object.keys(byTheme).forEach(function (theme) {
-        var section = document.getElementById(theme);
-        if (!section) return;
-        var grid = section.querySelector('.card-grid');
-        if (!grid) return;
+    function updateArrows() {
+      var maxScroll = track.scrollWidth - track.clientWidth;
+      var hasOverflow = maxScroll > 4;
+      prev.disabled = !hasOverflow || track.scrollLeft <= 4;
+      next.disabled = !hasOverflow || track.scrollLeft >= maxScroll - 4;
+      prev.style.visibility = hasOverflow ? 'visible' : 'hidden';
+      next.style.visibility = hasOverflow ? 'visible' : 'hidden';
+    }
+    sliderUpdate = updateArrows;
 
-        // Maximaal 8 skills per thema op de hoofdpagina (2 rijen van 4);
-        // de rest is te zien via de "Alle skills" knop naar de themapagina.
-        var html = byTheme[theme].slice(0, 8).map(renderSkillCard).join('');
-        grid.innerHTML = html;
-      });
+    function scrollAmount() {
+      var card = track.querySelector('.slider-card');
+      return card ? card.offsetWidth + 16 : track.clientWidth;
+    }
 
-      console.log('Skillsmederij: ' + skills.length + ' skills geladen van GitHub');
-    }).catch(function (err) {
-      console.warn('Skillsmederij: dynamisch laden mislukt, statische fallback actief', err);
+    prev.addEventListener('click', function () {
+      track.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
     });
+    next.addEventListener('click', function () {
+      track.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', updateArrows, { passive: true });
+    window.addEventListener('resize', updateArrows);
+    updateArrows();
   }
 
-  // === Docs pagina: ververs skill details ===
+  // === Docs pagina: ververs slidebalk en skill details ===
   function initDocsPage(theme) {
+    initSlider();
     fetchSkillsByTheme(theme).then(function (skills) {
       if (skills.length === 0) return; // Fallback: statische HTML blijft
 
-      var main = document.querySelector('main');
-      if (!main) return;
+      // Ververs de slidebalk-kaarten
+      var track = document.querySelector('.slider-track');
+      if (track) {
+        track.innerHTML = skills.map(renderSliderCard).join('');
+      }
 
-      // Vind alle bestaande docs-skill secties en vervang ze
-      // Strategie: bouw nieuwe HTML en vervang de sectie voor sectie
+      // Vervang de detail-secties
       skills.forEach(function (skill) {
         var existing = document.getElementById(skill.name);
         if (existing) {
@@ -241,6 +238,7 @@
         }
       });
 
+      if (sliderUpdate) sliderUpdate();
       console.log('Skillsmederij: ' + skills.length + ' skills geladen van GitHub');
     }).catch(function (err) {
       console.warn('Skillsmederij: dynamisch laden mislukt, statische fallback actief', err);
@@ -253,9 +251,7 @@
     var path = window.location.pathname;
     var page = path.substring(path.lastIndexOf('/') + 1) || 'index.html';
 
-    if (page === 'index.html' || page === '') {
-      initIndexPage();
-    } else if (page.indexOf('herschrijven') !== -1) {
+    if (page.indexOf('herschrijven') !== -1) {
       initDocsPage('herschrijven');
     } else if (page.indexOf('samenvatten') !== -1) {
       initDocsPage('samenvatten');

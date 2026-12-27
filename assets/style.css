@@ -247,6 +247,79 @@ p {
   align-self: flex-end;
 }
 
+.theme-card h3 {
+  font-size: 1.5rem;
+}
+
+/* Slidebalk met skills (subpagina's) */
+.skill-slider {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-block: 1.5rem 2rem;
+}
+
+.slider-track {
+  display: flex;
+  flex: 1;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-block: 0.25rem;
+  scrollbar-width: thin;
+}
+
+.slider-card {
+  flex: 0 0 calc(25% - 0.75rem);
+  scroll-snap-align: start;
+}
+
+.slider-card p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.slider-arrow {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent-dark);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slider-arrow:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+.slider-arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+@media (max-width: 900px) {
+  .slider-card {
+    flex-basis: calc(50% - 0.5rem);
+  }
+}
+
+@media (max-width: 560px) {
+  .slider-card {
+    flex-basis: 100%;
+  }
+}
+
 .card-actions {
   display: flex;
   flex-wrap: wrap;
