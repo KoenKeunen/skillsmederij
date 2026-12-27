@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="nl">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Skills en installatie-instructies voor het thema Analyseren in Skillsmederij.">
+ <title>Analyseren — Skillsmederij</title>
+ <link rel="icon" href="../assets/skillsmederij-logo.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhoud">Direct naar de inhoud</a>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="../index.html"><img src="../assets/skillsmederij-logo.svg" alt="" width="42" height="42">Skillsmederij</a>
+  <nav class="site-nav" aria-label="Hoofdnavigatie">
+   <ul>
+    <li><a href="../index.html#herschrijven">Herschrijven</a></li>
+    <li><a href="../index.html#samenvatten">Samenvatten</a></li>
+    <li><a href="../index.html#analyseren">Analyseren</a></li>
+    <li><a href="https://github.com/KoenKeunen/skillsmederij">GitHub</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="inhoud">
+ <nav aria-label="Kruimelpad"><a href="../index.html">Skillsmederij</a> / Analyseren</nav>
+ <section class="hero">
+  <p class="eyebrow">Thema</p>
+  <h1>Analyseren</h1>
+  <p class="lead">Drie skills voor cijfermatige analyse en presentatie. Financiële trends krijgen bronnen, presentaties blijven compact en tabellen krijgen een verplichte AI-disclaimer.</p>
+  <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ </section>
+ <section class="docs-skill" id="financiele-trends">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Financiële trends</h2>
+  <p>De skill rapporteert de belangrijkste trends en alle gesignaleerde cijfers die niet in de trendlijn passen, zoals een jaar met onverwachts hoge of lage kosten. Bij elke trend en afwijking vermeldt zij het bestand en de beschikbare alinea, tabel, pagina, werkblad, tab of cellocatie.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/financiele-trends/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/financiele-trends/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/analyseren/financiele-trends">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Cijfermatige data uit pdf, pptx en/of xlsx, ook meerdere bestanden tegelijk. Kale tekst zonder cijfers wordt niet geaccepteerd.</li>
+  <li><strong>Context vooraf:</strong> De skill vraagt naar ontbrekende doelgroep, toon, outputvorm en waar nodig tijdvak of vergelijkingen voordat zij start.</li>
+  <li><strong>Output:</strong> Leesbare Nederlandstalige tekst, eventueel met een korte tabel, met een bron bij elke trend en de verplichte AI-disclaimer.</li>
+ </ul>
+ <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ <section class="install-block">
+  <h3>Installeren in je chatbot</h3>
+  <div class="table-wrap"><table><thead><tr><th>Chatapp</th><th>Copy-paste-installatie-instructie</th></tr></thead><tbody><tr><td>Claude (claude.ai, betaald plan)</td><td>Download de zip van deze skill en upload hem via Settings &gt; Capabilities &gt; Custom Skills &gt; Upload.</td></tr><tr><td>ChatGPT (web/desktop, Work-tab, Business/Edu)</td><td>Ga naar Plugins &gt; Skills &gt; Toevoegen &gt; Upload from your computer en upload de zip. Of deel de skill binnen je workspace via Skills &gt; (•••) &gt; Share.</td></tr><tr><td>Gemini (Enterprise, web)</td><td>Ga in de webchat naar Skills &gt; + &gt; Upload skill en upload de .zip of .md.</td></tr><tr><td>Microsoft 365 Copilot</td><td>Ga in Copilot naar Plugins &gt; Add &gt; Upload (of laat Copilot de skill aanmaken). Voor distributie in je organisatie: verpak de skill als plugin via Work IQ Dev Tools.</td></tr></tbody></table></div>
+  <h4>Gebruik je een coding-agent of CLI?</h4>
+  <pre><code>npx -y skills add KoenKeunen/skillsmederij --skill financiele-trends --agent &lt;claude-code|codex|gemini-cli|github-copilot&gt;
+gemini skills install https://github.com/KoenKeunen/skillsmederij
+gh skill install KoenKeunen/skillsmederij financiele-trends</code></pre>
+ </section>
+</section><section class="docs-skill" id="pptx-generator">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Pptx-generator</h2>
+  <p>De skill gebruikt een lege PowerPoint-template als die is aangeleverd en stemt anders de opmaak af op een formele of informele presentatie en op de doelgroep. De laatste slide bevat de verplichte AI-disclaimer.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/pptx-generator/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/pptx-generator/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/analyseren/pptx-generator">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Txt, docx, pdf, md, xlsx of csv met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx mag alleen als template.</li>
+  <li><strong>Context vooraf:</strong> Zonder template vraagt de skill of je er alsnog een wilt aanleveren en anders naar formele of informele vorm en doelgroep. Ook ontbrekende toon, outputvorm en Google-omgeving worden gevraagd.</li>
+  <li><strong>Output:</strong> Standaard .pptx, of een Google Slides-formaat of instructie in een Google-omgeving. Slides hebben steekwoorden, hooguit af en toe één kort zinnetje en Nederlandse placeholders zoals “[ruimte voor afbeelding: ...]”.</li>
+ </ul>
+ <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ <section class="install-block">
+  <h3>Installeren in je chatbot</h3>
+  <div class="table-wrap"><table><thead><tr><th>Chatapp</th><th>Copy-paste-installatie-instructie</th></tr></thead><tbody><tr><td>Claude (claude.ai, betaald plan)</td><td>Download de zip van deze skill en upload hem via Settings &gt; Capabilities &gt; Custom Skills &gt; Upload.</td></tr><tr><td>ChatGPT (web/desktop, Work-tab, Business/Edu)</td><td>Ga naar Plugins &gt; Skills &gt; Toevoegen &gt; Upload from your computer en upload de zip. Of deel de skill binnen je workspace via Skills &gt; (•••) &gt; Share.</td></tr><tr><td>Gemini (Enterprise, web)</td><td>Ga in de webchat naar Skills &gt; + &gt; Upload skill en upload de .zip of .md.</td></tr><tr><td>Microsoft 365 Copilot</td><td>Ga in Copilot naar Plugins &gt; Add &gt; Upload (of laat Copilot de skill aanmaken). Voor distributie in je organisatie: verpak de skill als plugin via Work IQ Dev Tools.</td></tr></tbody></table></div>
+  <h4>Gebruik je een coding-agent of CLI?</h4>
+  <pre><code>npx -y skills add KoenKeunen/skillsmederij --skill pptx-generator --agent &lt;claude-code|codex|gemini-cli|github-copilot&gt;
+gemini skills install https://github.com/KoenKeunen/skillsmederij
+gh skill install KoenKeunen/skillsmederij pptx-generator</code></pre>
+ </section>
+</section><section class="docs-skill" id="tabel-generator">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Tabel-generator</h2>
+  <p>De skill vat cijfermatige informatie op hoofdlijnen samen en verzint geen ontbrekende waarden. Onder elke tabel plaatst zij altijd de exacte verplichte AI-disclaimer.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/tabel-generator/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/analyseren/tabel-generator/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/analyseren/tabel-generator">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Docx, pdf, xlsx, csv of een ander leesbaar inhoudelijk document met cijfers.</li>
+  <li><strong>Context vooraf:</strong> Bij aanroepen vraagt de skill altijd expliciet wat je wilt, welke kolommen, vergelijkingen en tijdvak nodig zijn en waar de data over gaat. Ook ontbrekende doelgroep, toon en outputvorm worden gevraagd.</li>
+  <li><strong>Output:</strong> Standaard een Excel-bestand, of op expliciet verzoek een Markdown- of docx-tabel, altijd in het Nederlands en met de AI-disclaimer direct onder elke tabel.</li>
+ </ul>
+ <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ <section class="install-block">
+  <h3>Installeren in je chatbot</h3>
+  <div class="table-wrap"><table><thead><tr><th>Chatapp</th><th>Copy-paste-installatie-instructie</th></tr></thead><tbody><tr><td>Claude (claude.ai, betaald plan)</td><td>Download de zip van deze skill en upload hem via Settings &gt; Capabilities &gt; Custom Skills &gt; Upload.</td></tr><tr><td>ChatGPT (web/desktop, Work-tab, Business/Edu)</td><td>Ga naar Plugins &gt; Skills &gt; Toevoegen &gt; Upload from your computer en upload de zip. Of deel de skill binnen je workspace via Skills &gt; (•••) &gt; Share.</td></tr><tr><td>Gemini (Enterprise, web)</td><td>Ga in de webchat naar Skills &gt; + &gt; Upload skill en upload de .zip of .md.</td></tr><tr><td>Microsoft 365 Copilot</td><td>Ga in Copilot naar Plugins &gt; Add &gt; Upload (of laat Copilot de skill aanmaken). Voor distributie in je organisatie: verpak de skill als plugin via Work IQ Dev Tools.</td></tr></tbody></table></div>
+  <h4>Gebruik je een coding-agent of CLI?</h4>
+  <pre><code>npx -y skills add KoenKeunen/skillsmederij --skill tabel-generator --agent &lt;claude-code|codex|gemini-cli|github-copilot&gt;
+gemini skills install https://github.com/KoenKeunen/skillsmederij
+gh skill install KoenKeunen/skillsmederij tabel-generator</code></pre>
+ </section>
+</section>
+</main>
+<footer class="site-footer">
+ <div class="footer-inner">
+  <p>Skillsmederij · open Agent Skills onder de <a href="../LICENSE">MIT-licentie</a>.</p>
+  <p><a href="https://github.com/KoenKeunen/skillsmederij">Bekijk de repository op GitHub</a></p>
+ </div>
+</footer>
+</body>
+</html>

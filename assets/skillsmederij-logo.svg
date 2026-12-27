@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Skillsmederij-logo</title>
+  <desc id="desc">Een eenvoudige aambeeldvorm met drie vonken, als symbool voor het smeden van skills.</desc>
+  <rect width="64" height="64" rx="14" fill="#147d78"/>
+  <path d="M14 25h28c2 0 3-1 5-3 3 5 1 10-5 12H29v6h9v5H18v-5h9v-6h-8c-3 0-5-2-5-5v-4z" fill="#f6f4ee"/>
+  <path d="M45 12v7M52 16l-5 5M38 16l5 5" fill="none" stroke="#f2b36d" stroke-width="3" stroke-linecap="round"/>
+</svg>
