@@ -12,7 +12,7 @@ Deze skill maakt een overzichtelijke presentatie met de belangrijkste data en ho
 
 **Verplichte AI-disclaimer:** AI-gegenereerd: AI kan fouten maken; de maker is als expert zelf verantwoordelijk voor de inhoudelijke controle.
 
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/analyseren/pptx-generator).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/presenteren/pptx-generator).
 
 ## Installeren in je chatbot
 

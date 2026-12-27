@@ -1,6 +1,6 @@
 # Skillsmederij
 
-Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat tien skills in drie thema's: herschrijven, samenvatten en analyseren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot en Mistral Vibe (Le Chat) en voor coding-agents met CLI-ondersteuning.
+Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat tien skills in vier thema's: herschrijven, samenvatten, analyseren en presenteren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot en Mistral Vibe (Le Chat) en voor coding-agents met CLI-ondersteuning.
 
 **Universele taalregel:** alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.
 
@@ -28,8 +28,13 @@ Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-
 | Skill | Werking |
 |---|---|
 | [Financiële trends](skills/analyseren/financiele-trends/README.md) | Analyseert financiële trends en opvallende afwijkingen in pdf-, pptx- en xlsx-bestanden, altijd met bronvermelding per trend. |
-| [Pptx-generator](skills/analyseren/pptx-generator/README.md) | Maakt een compacte PowerPoint of Google Slides-presentatie van de belangrijkste data en hoofdlijnen. |
 | [Tabel-generator](skills/analyseren/tabel-generator/README.md) | Maakt een overzichtelijke tabel met de belangrijkste cijfers, standaard als Excel-bestand. |
+
+### Presenteren
+
+| Skill | Werking |
+|---|---|
+| [Pptx-generator](skills/presenteren/pptx-generator/README.md) | Maakt een compacte PowerPoint of Google Slides-presentatie van de belangrijkste data en hoofdlijnen. |
 
 Elke skill-map bevat een Engelstalige `SKILL.md` met de werkinstructies en een Nederlandstalige `README.md` met invoergrenzen, contextvragen, installatie en een downloadlink voor een zip van alleen die skill.
 
@@ -75,11 +80,13 @@ skillsmederij/
 ├── docs/
 │   ├── herschrijven.html
 │   ├── samenvatten.html
-│   └── analyseren.html
+│   ├── analyseren.html
+│   └── presenteren.html
 ├── skills/
 │   ├── herschrijven/ (4 skills)
 │   ├── samenvatten/ (3 skills)
-│   └── analyseren/ (3 skills)
+│   ├── analyseren/ (2 skills)
+│   └── presenteren/ (1 skill)
 └── .agents/
     └── README.md
 ```

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Skills en installatie-instructies voor het thema Presenteren in Skillsmederij.">
+ <title>Presenteren — Skillsmederij</title>
+ <link rel="icon" href="../assets/skillsmederij-logo.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhoud">Direct naar de inhoud</a>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="../index.html"><img src="../assets/skillsmederij-logo.svg" alt="" width="42" height="42">Skillsmederij</a>
+  <nav class="site-nav" aria-label="Hoofdnavigatie">
+   <ul>
+    <li><a href="https://github.com/KoenKeunen/skillsmederij">GitHub</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="inhoud">
+ <nav aria-label="Kruimelpad"><a href="../index.html">Skillsmederij</a> / Presenteren</nav>
+ <section class="hero">
+  <p class="eyebrow">Thema</p>
+  <h1>Presenteren</h1>
+  <p class="lead">Skills voor het maken van presentaties. Van data naar compacte slides met de belangrijkste hoofdlijnen.</p>
+  <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ </section>
+ <section class="docs-skill" id="pptx-generator">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Pptx-generator</h2>
+  <p>De skill gebruikt een lege PowerPoint-template als die is aangeleverd en stemt anders de opmaak af op een formele of informele presentatie en op de doelgroep. De laatste slide bevat de verplichte AI-disclaimer.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/pptx-generator/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/pptx-generator/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/presenteren/pptx-generator">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Txt, docx, pdf, md, xlsx of csv met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx mag alleen als template.</li>
+  <li><strong>Context vooraf:</strong> Zonder template vraagt de skill of je er alsnog een wilt aanleveren en anders naar formele of informele vorm en doelgroep. Ook ontbrekende toon, outputvorm en Google-omgeving worden gevraagd.</li>
+  <li><strong>Output:</strong> Standaard .pptx, of een Google Slides-formaat of instructie in een Google-omgeving. Slides hebben steekwoorden, hooguit af en toe één kort zinnetje en Nederlandse placeholders zoals “[ruimte voor afbeelding: ...]”.</li>
+ </ul>
+ <p class="language-rule"><strong>Universele taalregel:</strong> Alle gegenereerde output van elke skill is ALTIJD in het NEDERLANDS, ongeacht de taal van de input. Franse, Engelse of andersstalige input levert dus altijd een Nederlandstalig resultaat op.</p>
+ <section class="install-block">
+  <h3>Installeren in je chatbot</h3>
+  <div class="table-wrap"><table><thead><tr><th>Chatapp</th><th>Copy-paste-installatie-instructie</th></tr></thead><tbody><tr><td>Claude (claude.ai)</td><td>Download de zip van deze skill en upload hem via <strong>Customize &gt; Skills &gt; Upload skill</strong> (of <strong>Settings &gt; Features &gt; Custom Skills</strong>).</td></tr><tr><td>ChatGPT (Business/Enterprise/Edu)</td><td>Ga naar <strong>Plugins &gt; Skills &gt; Add &gt; Upload from your computer</strong> en upload de zip. Voor Free/Plus/Pro: plak de inhoud van SKILL.md in een Project of via Custom Instructions.</td></tr><tr><td>Gemini (web)</td><td>Ga naar <a href="https://gemini.google.com">gemini.google.com</a> &gt; <strong>Customize &gt; Skills &gt; Create &gt; Upload</strong> en upload de .zip of SKILL.md.</td></tr><tr><td>Microsoft 365 Copilot</td><td>Ga in Copilot naar <strong>Plugins &gt; Add &gt; Upload</strong> en upload de .zip of SKILL.md.</td></tr><tr><td>Mistral Vibe (Le Chat)</td><td>Ga naar <strong>Context &gt; Skills &gt; New Skill</strong>, plak de inhoud van SKILL.md en klik op <strong>Create Skill</strong>.</td></tr></tbody></table></div>
+  <h4>Gebruik je een coding-agent of CLI?</h4>
+  <pre><code>npx -y skills add KoenKeunen/skillsmederij --skill pptx-generator --agent &lt;claude-code|codex|gemini-cli|github-copilot|mistral-vibe&gt;</code></pre>
+ </section>
+</section>
+</main>
+<footer class="site-footer">
+ <div class="footer-inner">
+  <p>Skillsmederij · open Agent Skills onder de <a href="../LICENSE">MIT-licentie</a>.</p>
+  <p><a href="https://github.com/KoenKeunen/skillsmederij">Bekijk de repository op GitHub</a></p>
+ </div>
+</footer>
+</body>
+</html>
