@@ -129,8 +129,33 @@ main {
 }
 
 .hero {
-  max-width: 780px;
   padding-block: 1.5rem 2.5rem;
+}
+
+.hero-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.hero-text {
+  flex: 0 1 780px;
+  max-width: 780px;
+}
+
+.hero-photo {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.hero-photo img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 
 .eyebrow {
@@ -517,6 +542,17 @@ code {
 
   .hero {
     padding-top: 0.8rem;
+  }
+
+  .hero-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .hero-photo img {
+    width: min(260px, 100%);
+    margin-inline: auto;
   }
 
   .install-block {
