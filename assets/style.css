@@ -526,7 +526,6 @@ code {
 }
 
 @media (max-width: 720px) {
-  .header-inner,
   .theme-heading {
     align-items: flex-start;
     flex-direction: column;
@@ -534,6 +533,10 @@ code {
 
   .header-inner {
     gap: 0.8rem;
+  }
+
+  .brand {
+    font-size: 1.1rem;
   }
 
   main {
