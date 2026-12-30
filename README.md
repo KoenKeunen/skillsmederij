@@ -12,6 +12,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 |---|---|
 | [Formele brief](skills/herschrijven/formele-brief/README.md) | Herschrijft je tekst naar een formele brief in docx formaat. |
 | [Informele brief](skills/herschrijven/informele-brief/README.md) | Herschrijft je tekst naar een informele docx brief voor jouw doelgroep. |
+| [De professor](skills/herschrijven/de-professor/README.md) | Factcheckt je tekst en voorziet die van wetenschappelijke feiten. |
 
 ### Samenvatten
 

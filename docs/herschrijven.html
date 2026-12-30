@@ -40,6 +40,11 @@
     <p>Herschrijft je tekst naar een informele docx brief voor jouw doelgroep.</p>
     <a class="button" href="#informele-brief">Ga naar deze skill</a>
    </article>
+   <article class="skill-card slider-card">
+    <h3>De professor</h3>
+    <p>Factcheckt je tekst en voorziet die van wetenschappelijke feiten.</p>
+    <a class="button" href="#de-professor">Ga naar deze skill</a>
+   </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
  </nav>
@@ -77,6 +82,25 @@
   <li><strong>Context vooraf:</strong> De skill vraagt altijd eerst expliciet naar de doelgroep (relatie met de afzender en context) en naar ontbrekende gegevens, tenzij die antwoorden al in hetzelfde bericht staan.</li>
   <li><strong>Werkwijze:</strong> Herschrijft altijd informeel, met toon, aanhef en slotgroet afgestemd op de doelgroep; neemt briefhoofdegegevens over en verzint geen feiten.</li>
   <li><strong>Output:</strong> Altijd een .docx-bestand met de complete informele Nederlandstalige brief voor jouw doelgroep, gemaakt via de ingebouwde document-/canvasfunctie van de app; ontbrekende gegevens staan als invul-template tussen hoekhaken.</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="de-professor">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>De professor</h2>
+  <p>De skill factcheckt een aangeleverde tekst op basis van wetenschappelijke kennis en betrouwbare bronnen, en vult die aan met correcte bronvermelding. Bij vermoedelijke fouten volgt eerst een wedervraag met de beste bron.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/de-professor/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/de-professor/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/de-professor">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Een aangeleverde tekst in elk formaat; het formaat maakt niet uit.</li>
+  <li><strong>Context vooraf:</strong> Bij vermoedelijke feitelijke fouten volgt eerst een wedervraag met de beste bron en de vraag of de tekst moet worden aangescherpt.</li>
+  <li><strong>Werkwijze:</strong> Controle met wetenschappelijke kennis en betrouwbare bronnen; Wikipedia alleen als minimaal 3 andere betrouwbare sites het feit bevestigen; reddit, blogs en sociale media worden nooit gebruikt.</li>
+  <li><strong>Output:</strong> Altijd platte tekst, maximaal 50% langer dan het origineel, met bronvermelding en onderaan de vaste schuingedrukte AI-waarschuwing.</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>
