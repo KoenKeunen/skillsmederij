@@ -24,6 +24,7 @@
     { name: 'de-professor', path: 'skills/herschrijven/de-professor/README.md', theme: 'herschrijven' },
     { name: 'andere-doelgroep', path: 'skills/herschrijven/andere-doelgroep/README.md', theme: 'herschrijven' },
     { name: 'de-notulist', path: 'skills/herschrijven/de-notulist/README.md', theme: 'herschrijven' },
+    { name: 'betalingsherinnering', path: 'skills/herschrijven/betalingsherinnering/README.md', theme: 'herschrijven' },
     { name: 'informele-brief-inkorten', path: 'skills/samenvatten/informele-brief-inkorten/README.md', theme: 'samenvatten' },
     { name: 'korte-samenvatting', path: 'skills/samenvatten/korte-samenvatting/README.md', theme: 'samenvatten' },
     { name: 'gedetailleerde-samenvatting', path: 'skills/samenvatten/gedetailleerde-samenvatting/README.md', theme: 'samenvatten' },
