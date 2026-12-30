@@ -46,14 +46,9 @@
     <a class="button" href="#kinder-samenvatting">Ga naar deze skill</a>
    </article>
    <article class="skill-card slider-card">
-    <h3>Formele brief inkorten</h3>
-    <p>Kort een formele brief in zonder essentiële informatie te verliezen. De output vermeldt kort wat eventueel is weggelaten.</p>
-    <a class="button" href="#formele-brief-inkorten">Ga naar deze skill</a>
-   </article>
-   <article class="skill-card slider-card">
-    <h3>Informele brief inkorten</h3>
-    <p>Maakt een informele brief korter en behoudt alle informatie die essentieel is voor de lezer. Weglatingen worden kort benoemd.</p>
-    <a class="button" href="#informele-brief-inkorten">Ga naar deze skill</a>
+    <h3>Brief inkorten</h3>
+    <p>Vat een aangeleverde brief samen in een docx met behoud van schrijfstijl.</p>
+    <a class="button" href="#brief-inkorten">Ga naar deze skill</a>
    </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
@@ -110,39 +105,22 @@
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>
-<section class="docs-skill" id="formele-brief-inkorten">
+<section class="docs-skill" id="brief-inkorten">
  <header>
   <p class="eyebrow">Skill</p>
-  <h2>Formele brief inkorten</h2>
-  <p>De skill behoudt de formele briefstructuur en alle informatie die essentieel is voor de lezer. Alleen niet-essentiële delen worden ingekort of weggelaten, met een korte toelichting in de output.</p>
+  <h2>Brief inkorten</h2>
+  <p>De skill vat een aangeleverde brief samen in een .docx met behoud van de schrijfstijl van het origineel. De gewenste lengte wordt gevraagd als die ontbreekt; aanhef en afsluiting tellen nooit mee in het percentage.</p>
   <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/formele-brief-inkorten/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/formele-brief-inkorten/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/formele-brief-inkorten">Download zip</a>
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/brief-inkorten/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/brief-inkorten/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/brief-inkorten">Download zip</a>
   </div>
  </header>
  <ul class="detail-list">
-  <li><strong>Invoer:</strong> Alleen txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund.</li>
-  <li><strong>Context vooraf:</strong> De skill vraagt naar doelgroep, gewenste stijl en gewenste outputvorm, tenzij die antwoorden expliciet in hetzelfde bericht staan.</li>
-  <li><strong>Output:</strong> Een kortere Nederlandstalige brief en een korte vermelding van weggelaten niet-essentiële informatie.</li>
- </ul>
- <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
-</section>
-<section class="docs-skill" id="informele-brief-inkorten">
- <header>
-  <p class="eyebrow">Skill</p>
-  <h2>Informele brief inkorten</h2>
-  <p>De skill verwijdert vooral herhaling en niet-essentiële uitleg, zonder de persoonlijke toon en briefstructuur onnodig te veranderen. De lezer houdt alle informatie die nodig is om de brief te begrijpen.</p>
-  <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/informele-brief-inkorten/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/informele-brief-inkorten/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/informele-brief-inkorten">Download zip</a>
-  </div>
- </header>
- <ul class="detail-list">
-  <li><strong>Invoer:</strong> Alleen txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund.</li>
-  <li><strong>Context vooraf:</strong> De skill vraagt naar doelgroep, gewenste stijl en gewenste outputvorm, tenzij die antwoorden expliciet in hetzelfde bericht staan.</li>
-  <li><strong>Output:</strong> Een kortere Nederlandstalige brief plus een korte toelichting op eventuele weglatingen.</li>
+  <li><strong>Invoer:</strong> Een aangeleverde brief als platte tekst of bijlage (bijvoorbeeld txt, doc, docx, pdf, md of rtf); Excel en PowerPoint worden niet ondersteund.</li>
+  <li><strong>Context vooraf:</strong> Is de gewenste lengte niet duidelijk, dan vraagt de skill daarnaar (bijvoorbeeld 75% of 50%); het percentage geldt alleen voor de brieftekst, nooit voor aanhef en afsluiting.</li>
+  <li><strong>Werkwijze:</strong> Behoudt altijd de schrijfstijl van het origineel en kort alleen niet-essentiële inhoud in; persoonsgegevens worden vervangen door templates zoals &lt;naam&gt;, &lt;adres&gt;, &lt;emailadres&gt;, &lt;bankrekeningnummer&gt; en &lt;bsn&gt;.</li>
+  <li><strong>Output:</strong> Altijd een .docx met de ingekorte brief en een korte sectie "Toelichting op de inkorting"; stonden er persoonsgegevens in het origineel, dan volgt de waarschuwing ⚠️ over het delen daarvan met een chatbot. Voorafgaand vindt een grammaticale- en woordcheck plaats.</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>
