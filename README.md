@@ -41,7 +41,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 | Skill | Werking |
 |---|---|
-| [Pptx-generator](skills/presenteren/pptx-generator/README.md) | Maakt een compacte PowerPoint of Google Slides-presentatie van de belangrijkste data en hoofdlijnen. |
+| [PowerPointmaker](skills/presenteren/powerpointmaker/README.md) | Maak een PowerPoint op basis van bronnen. |
 
 ### Toetsen
 

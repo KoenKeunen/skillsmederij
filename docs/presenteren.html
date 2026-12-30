@@ -31,28 +31,30 @@
   <button class="slider-arrow slider-prev" type="button" aria-label="Vorige skills">‹</button>
   <div class="slider-track">
    <article class="skill-card slider-card">
-    <h3>Pptx-generator</h3>
-    <p>Maakt een compacte presentatie met de belangrijkste data en hoofdlijnen. Geen volle slides of automatische afbeeldingen; wel Nederlandse beeldplaceholders.</p>
-    <a class="button" href="#pptx-generator">Ga naar deze skill</a>
+    <h3>PowerPointmaker</h3>
+    <p>Maak een PowerPoint op basis van bronnen.</p>
+    <a class="button" href="#powerpointmaker">Ga naar deze skill</a>
    </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
  </nav>
-<section class="docs-skill" id="pptx-generator">
+<section class="docs-skill" id="powerpointmaker">
  <header>
   <p class="eyebrow">Skill</p>
-  <h2>Pptx-generator</h2>
-  <p>De skill gebruikt een lege PowerPoint-template als die is aangeleverd en stemt anders de opmaak af op een formele of informele presentatie en op de doelgroep. De laatste slide bevat de verplichte AI-disclaimer.</p>
+  <h2>PowerPointmaker</h2>
+  <p>Deze skill maakt een PowerPoint op basis van bronnen. Je kiest zelf of je een lege PowerPoint als layouttemplate aanlevert, hoeveel slides de presentatie krijgt en of de slides alleen steekwoorden bevatten of ook beknopte uitleg. Waar mogelijk voegt de skill open source afbeeldingen als gecomprimeerde WebP-bestanden toe, met de bron-url in de opmerkingen.</p>
   <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/pptx-generator/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/pptx-generator/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/presenteren/pptx-generator">Download zip</a>
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/powerpointmaker/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/powerpointmaker/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/presenteren/powerpointmaker">Download zip</a>
   </div>
  </header>
  <ul class="detail-list">
-  <li><strong>Invoer:</strong> Txt, docx, pdf, md, xlsx of csv met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx mag alleen als template.</li>
-  <li><strong>Context vooraf:</strong> Zonder template vraagt de skill of je er alsnog een wilt aanleveren en anders naar formele of informele vorm en doelgroep. Ook ontbrekende toon, outputvorm en Google-omgeving worden gevraagd.</li>
-  <li><strong>Output:</strong> Standaard .pptx, of een Google Slides-formaat of instructie in een Google-omgeving. Slides hebben steekwoorden, hooguit af en toe één kort zinnetje en Nederlandse placeholders zoals “[ruimte voor afbeelding: ...]”.</li>
+  <li><strong>Invoer:</strong> een tekstdocument (txt, docx, pdf of md) of een spreadsheet (xlsx of csv) met trends of data. Een bestaande pptx als inhoudsbron wordt geweigerd; een lege pptx is alleen toegestaan als opmaaktemplate. Bij een presentatie als bron vermeldt de skill welke bronformaten wel werken.</li>
+  <li><strong>Context vooraf:</strong> zonder lege template vraagt de skill of je alsnog een template wilt aanleveren en legt zij uit dat dit de vorm en layout van de presentatie verbetert. Je mag ook expliciet kiezen dat de skill de layout zelf zonder template genereert. Daarnaast moet je zelf het exacte aantal slides kiezen en aangeven of de slides alleen bullet points met de belangrijkste begrippen bevatten of ook beknopte uitleg van die begrippen. Ontbrekende context over doelgroep, toon, outputvorm en een Google-omgeving wordt in dezelfde vraagronde gevraagd. De skill start pas na deze antwoorden en kiest nooit zelf het slideaantal of de tekstvorm.</li>
+  <li><strong>Werkwijze:</strong> de skill selecteert de belangrijkste data en hoofdlijnen uit de bronnen en gebruikt een aangeleverde lege template voor de opmaak, of genereert zelf een passende layout. Waar de inhoud een afbeelding verduidelijkt, zoekt zij een relevante open source of vrij gelicenseerde afbeelding en controleert zij de gebruikslicentie. Elke afbeelding wordt vóór plaatsing gecomprimeerd of geconverteerd naar WebP. De exacte bron-url komt in de opmerkingen van de slide; waar beschikbaar worden ook de directe afbeeldings-url, maker en licentie vermeld. Zonder geschikte gecontroleerde afbeelding gebruikt de skill een Nederlandse placeholder.</li>
+  <li><strong>Output:</strong> standaard een .pptx-bestand; in een Google-omgeving een Google Slides-formaat of duidelijke instructies voor Google Slides. De presentatie heeft het door jou gekozen aantal slides en de gekozen tekstvorm: alleen steekwoorden of steekwoorden met beknopte uitleg. Op de eerste slide staat onder de titel en subtitel de verplichte AI-disclaimer, niet op de laatste slide. Vóór oplevering controleert de skill het slideaantal, de tekstvorm, de WebP-afbeeldingen, de bron-url's in de opmerkingen en of het bestand correct opent.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> AI-gegenereerd: AI maakt fouten; je bent als maker als expert zelf verantwoordelijk voor de inhoudelijke controle.</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>

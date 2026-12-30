@@ -29,7 +29,7 @@
     { name: 'jongeren-samenvatting', path: 'skills/samenvatten/jongeren-samenvatting/README.md', theme: 'samenvatten' },
     { name: 'financiele-trends', path: 'skills/analyseren/financiele-trends/README.md', theme: 'analyseren' },
     { name: 'tabel-generator', path: 'skills/analyseren/tabel-generator/README.md', theme: 'analyseren' },
-    { name: 'pptx-generator', path: 'skills/presenteren/pptx-generator/README.md', theme: 'presenteren' },
+    { name: 'powerpointmaker', path: 'skills/presenteren/powerpointmaker/README.md', theme: 'presenteren' },
     { name: 'tweede-versie', path: 'skills/toetsen/tweede-versie/README.md', theme: 'toetsen' }
   ];
 
