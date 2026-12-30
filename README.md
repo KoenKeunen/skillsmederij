@@ -10,7 +10,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 | Skill | Werking |
 |---|---|
-| [Formele brief herschrijven](skills/herschrijven/formele-brief-herschrijven/README.md) | Herschrijft een formele brief voor de gekozen doelgroep en stijl, met behoud van aanhef, afsluiting, opmaak en structuur. |
+| [Brief formeel herschrijven](skills/herschrijven/brief-formeel-herschrijven/README.md) | Herschrijft een aangeleverde brief of tekst naar een altijd formele Nederlandse brief, met briefhoofd en invul-templates voor ontbrekende gegevens. |
 | [Informele brief herschrijven](skills/herschrijven/informele-brief-herschrijven/README.md) | Herschrijft een informele brief met behoud van de herkenbare briefstructuur en stemt de tekst af op lezer en stijl. |
 
 ### Samenvatten
