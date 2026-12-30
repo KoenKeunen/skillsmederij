@@ -14,6 +14,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 | [Informele brief](skills/herschrijven/informele-brief/README.md) | Herschrijft je tekst naar een informele docx brief voor jouw doelgroep. |
 | [De professor](skills/herschrijven/de-professor/README.md) | Factcheckt je tekst en voorziet die van wetenschappelijke feiten. |
 | [Andere doelgroep](skills/herschrijven/andere-doelgroep/README.md) | Past de schrijfstijl van je tekst aan voor een specifieke doelgroep. |
+| [De notulist](skills/herschrijven/de-notulist/README.md) | Zet ruwe notulen om naar gestructureerde professionele notulen. |
 
 ### Samenvatten
 
