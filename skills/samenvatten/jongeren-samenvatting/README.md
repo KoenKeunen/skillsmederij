@@ -1,28 +1,26 @@
 ---
-name: kinder-samenvatting
-title: Kinder-samenvatting
+name: jongeren-samenvatting
+title: Jongeren samenvatting
 theme: samenvatten
 theme_title: Samenvatten
-short_description: Maakt een samenvatting die volledig is afgestemd op de exacte leeftijd van het kind. Woordkeuze, zinslengte en uitleg veranderen met de leeftijd.
+short_description: Vat ingewikkelde teksten voor elke leeftijd samen.
 ---
 
-# Kinder-samenvatting
+# Jongeren samenvatting
 
-Deze skill maakt een samenvatting die volledig is afgestemd op de exacte leeftijd van het kind. Taalgebruik, zinslengte, woordkeuze en uitleg worden daarop aangepast.
+Deze skill vat ingewikkelde teksten voor elke leeftijd samen. De leeftijdsgroep moet vóór het samenvatten duidelijk zijn; woordkeuze, abstractieniveau, zinslengte, uitleg en toon worden daarop afgestemd. Je kiest ook zelf in welke vorm je de samenvatting wilt ontvangen, bijvoorbeeld als tekst in de chat, doc of pdf.
 
 AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 **Invoer:** alleen tekstbestanden in de formaten txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund. Bij een ander bestandsformaat meldt de skill welke formaten wel werken.
 
-**Vooraf:** de skill vraagt vóór het samenvatten naar de beoogde lezer, de gewenste toon en de gewenste outputvorm. Zij start pas nadat alle ontbrekende antwoorden bekend zijn.
+**Vooraf:** de skill start pas als de leeftijdsgroep van de beoogde lezer duidelijk is. Is alleen sprake van een “kind”, “jongere” of “tiener”, dan vraagt de skill naar een exacte leeftijd of duidelijke leeftijdsgroep, zoals 8-10, 12-14 of 15-17 jaar. Ontbreekt de gewenste toon of outputvorm, dan vraagt de skill daarnaar in dezelfde gecombineerde vraagronde en wacht op de antwoorden.
 
-**Specifiek:** de skill vraagt altijd naar de exacte leeftijd. Een tekst voor een kind van 10 jaar verschilt sterk van een tekst voor een kind van 15 jaar; oudere kinderen krijgen geen kinderachtige taal en jongere kinderen geen te complexe zinnen.
+**Werkwijze:** de skill behoudt de hoofdzaken en essentiële informatie en voegt geen nieuwe feiten toe. Het abstractieniveau van de woorden wordt aangepast aan de leeftijdscategorie: kinderen van 10 of 11 jaar krijgen veel concretere en alledaagsere woorden dan een jongere van 17 jaar. Moeilijke termen worden waar nodig op leeftijdsniveau uitgelegd. De toon sluit altijd aan bij de leeftijdsgroep en bij het onderwerp en de gelegenheid van de tekst; oudere jongeren krijgen geen kinderachtige taal en jongere kinderen geen te complexe zinnen.
 
-**Altijd vragen:** de exacte leeftijd van het kind wordt altijd gevraagd, ook als al bekend is dat de samenvatting voor een kind is.
+**Output:** een Nederlandstalige samenvatting in exact de gekozen vorm: platte tekst in de chat, een .docx-bestand, een .pdf-bestand of een ander expliciet gevraagd formaat dat de app kan maken. Bestanden worden bij voorkeur gemaakt via de ingebouwde document-, canvas- of exportfunctie van de app en als downloadbare bijlage aangeleverd. Kan de app de gekozen vorm technisch niet maken, dan meldt de skill dat expliciet en levert zij de samenvatting als tekst aan. Voorafgaand aan oplevering vindt een grammaticale- en taalcheck plaats, inclusief een controle of de samenvatting nog bij de beoogde leeftijdsgroep past.
 
-**Output:** Een Nederlandstalige samenvatting waarvan taalgebruik, zinslengte, woordkeuze en uitleg passen bij de opgegeven leeftijd van het kind.
-
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/kinder-samenvatting).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/jongeren-samenvatting).
 
 ## Installeren in je chatbot
 
@@ -38,12 +36,11 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 ## Gebruik je een coding-agent of CLI?
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill kinder-samenvatting --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
+npx -y skills add KoenKeunen/skillsmederij --skill jongeren-samenvatting --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
 ```
 
 Of installeer direct vanuit deze repository:
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill kinder-samenvatting -y
+npx -y skills add KoenKeunen/skillsmederij --skill jongeren-samenvatting -y
 ```
-

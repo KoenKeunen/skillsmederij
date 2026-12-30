@@ -26,7 +26,7 @@
     { name: 'de-notulist', path: 'skills/herschrijven/de-notulist/README.md', theme: 'herschrijven' },
     { name: 'betalingsherinnering', path: 'skills/herschrijven/betalingsherinnering/README.md', theme: 'herschrijven' },
     { name: 'tekst-samenvatten', path: 'skills/samenvatten/tekst-samenvatten/README.md', theme: 'samenvatten' },
-    { name: 'kinder-samenvatting', path: 'skills/samenvatten/kinder-samenvatting/README.md', theme: 'samenvatten' },
+    { name: 'jongeren-samenvatting', path: 'skills/samenvatten/jongeren-samenvatting/README.md', theme: 'samenvatten' },
     { name: 'financiele-trends', path: 'skills/analyseren/financiele-trends/README.md', theme: 'analyseren' },
     { name: 'tabel-generator', path: 'skills/analyseren/tabel-generator/README.md', theme: 'analyseren' },
     { name: 'pptx-generator', path: 'skills/presenteren/pptx-generator/README.md', theme: 'presenteren' }
