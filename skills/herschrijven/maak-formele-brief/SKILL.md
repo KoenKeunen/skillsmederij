@@ -1,6 +1,6 @@
 ---
-name: brief-formeel-herschrijven
-description: Use when the user wants to rewrite a supplied letter or text into a formal Dutch business letter. The output is always formal. Takes over letterhead details (addresses, place and date, subject, salutation, closing) from docx or pdf input and inserts <placeholders> for missing data. Accepts only text input in txt, doc, docx, pdf, md, or rtf format.
+name: maak-formele-brief
+description: Use when the user wants to rewrite a supplied letter or text into a formal Dutch business letter. The output is always formal and is always delivered as a .docx file with correct formal formatting. Takes over letterhead details (addresses, place and date, subject, salutation, closing) from docx or pdf input and inserts <placeholders> for missing data. Accepts only text input in txt, doc, docx, pdf, md, or rtf format.
 ---
 
 # Rewrite a Letter into a Formal Dutch Business Letter
@@ -20,7 +20,15 @@ All generated output must always be in Dutch, regardless of the input language. 
 
 - Every rewrite results in a formal Dutch business letter, regardless of the tone of the source text. Never ask which writing style is desired and never deliver a neutral, friendly, or informal variant.
 - Use the formal "u"-form ("u", "uw", "u wordt") instead of "je" or "jij". Avoid colloquialisms, slang, and overly casual phrasing; use complete, carefully constructed sentences.
-- Base the letter on the Dutch business letter conventions published by taaladvies.net: https://taaladvies.net/opmaak-van-een-zakelijke-brief-in-nederland-algemeen/
+
+## Required output: a .docx file
+
+- Always deliver the final letter as a .docx file, never only as plain text in the chat.
+- First choice: use the app's built-in document or canvas feature to create the letter as a document and export or download it as Word (.docx). This applies to apps such as Mistral Vibe, Proton Lumo (Creations), Microsoft Copilot (Pages / Word for the web) and Claude (Docs). Use the app's own export or download option to save the result as .docx.
+- Only when the app has no built-in document feature, create the .docx with the available code tools, for example python-docx in a code executor or pandoc. Verify that the file is actually created and opens correctly before delivering it.
+- Offer the .docx file as a downloadable attachment, with a short Dutch note listing the remaining <placeholders>.
+- Format the document as a formal Dutch business letter: A4 with default margins, one standard font (Calibri 11 pt or Arial 10 pt), left-aligned blocks in the order of the letter structure below, a blank line between paragraphs, and the subject line in bold. No decorative fonts, colors, or images.
+- Only if creating a .docx is technically impossible in the environment, state that explicitly in Dutch and provide the complete formal letter as text plus the placeholder note, so the user can paste it into Word. Never silently fall back to plain text without explaining why.
 
 ## Letter structure to apply
 
@@ -57,7 +65,7 @@ Use the usual Dutch business letter order (all elements start at the left, parag
 3. Ask the questions about missing details that were not answered in the same message, and wait for the answers.
 4. Rewrite the content into a formal Dutch business letter, preserving all essential content, and apply the letter structure above.
 5. Take over the available letterhead data and insert <placeholders> for data that remains missing.
-6. Deliver the complete letter in Dutch, plus a short note listing the remaining placeholders.
+6. Deliver the complete letter as a .docx file with the formatting above, in Dutch, plus a short note listing the remaining placeholders.
 
 ## Final language check
 

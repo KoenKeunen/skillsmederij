@@ -18,7 +18,7 @@
 
   // Alle skills met hun pad in de repository
   var SKILLS = [
-    { name: 'brief-formeel-herschrijven', path: 'skills/herschrijven/brief-formeel-herschrijven/README.md', theme: 'herschrijven' },
+    { name: 'maak-formele-brief', path: 'skills/herschrijven/maak-formele-brief/README.md', theme: 'herschrijven' },
     { name: 'formele-brief-inkorten', path: 'skills/samenvatten/formele-brief-inkorten/README.md', theme: 'samenvatten' },
     { name: 'informele-brief-herschrijven', path: 'skills/herschrijven/informele-brief-herschrijven/README.md', theme: 'herschrijven' },
     { name: 'informele-brief-inkorten', path: 'skills/samenvatten/informele-brief-inkorten/README.md', theme: 'samenvatten' },
