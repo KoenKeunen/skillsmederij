@@ -7,12 +7,12 @@ description: Use when the user wants a second version of a supplied doc, docx, o
 
 ## Universal language rule
 
-All generated output must always be in Dutch, regardless of the input language. This includes all headings, body text, tables, explanations, questions, and disclaimers. Never translate or rewrite the supplied test content.
+All newly generated explanations, questions, warnings, and other chat output must always be in Dutch. Test questions, vocabulary, sources, and answer models for language subjects (MVT), such as English, French, German, or another target language, must remain in that target language when required by the assignment. Never translate or rewrite the supplied test content.
 
 ## Accepted input
 
 - Accept the test only as a .doc, .docx, or .pdf file.
-- Require a Dutch-language source test. If the source is not Dutch, state in Dutch that every sentence must remain verbatim identical and ask for a Dutch source instead of translating it.
+- Accept tests in Dutch or in the target language of a language subject (MVT), such as English, French, German, or another language. Keep target-language words and sentences in that language and never translate them into Dutch.
 - Accept an optional original answer model ("nakijkmodel") as a separate .doc, .docx, or .pdf attachment.
 - If another test format is offered, state in Dutch that it is unsupported and list the accepted formats: doc, docx, and pdf.
 
@@ -59,6 +59,9 @@ All generated output must always be in Dutch, regardless of the input language. 
 - First choice: use the app's built-in document or canvas feature (Mistral Vibe, Proton Lumo Creations, Microsoft Copilot Pages / Word for the web, Claude Docs) and export as Word (.docx). Otherwise use code tools such as python-docx or pandoc.
 - Preserve the original formatting as much as possible. Verify that every delivered file is actually created and opens correctly before offering it as a downloadable attachment.
 - Never silently substitute another format. If .docx creation is technically impossible, state that explicitly in Dutch and do not claim that the requested file was delivered.
+- After delivering the file(s) and any chat warnings, end the AI response with a new line containing exactly this warning:
+
+  ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*
 
 ## Procedure
 
@@ -69,13 +72,14 @@ All generated output must always be in Dutch, regardless of the input language. 
 5. If an original answer model was supplied, create the updated model with the correct new mappings.
 6. Perform the final integrity and language checks below and prepare any required ⚠️ warnings for the chat.
 7. Deliver the test .docx, the separate answer-model .docx when applicable, and the Dutch chat messages and warnings.
+8. End the AI response with the exact required output warning above, as the final line.
 
 ## Final integrity check
 
 - Compare the supplied test and the reordered test sentence by sentence. Confirm that every sentence is complete and verbatim identical, with no additions, omissions, duplications, spelling corrections, or rewording. Only the order may differ, plus the answer-option letters when the user approved option shuffling and relabeling.
 - Confirm that the header is still at the top, an existing closing element is still at the bottom, every structural block remains intact, and every source cluster remains together.
 - Confirm that the updated answer model matches the new order and any relabeled options.
-- The mandatory Final language check below applies only to newly written chat text. Never correct the supplied test or answer-model content during that check. Only deliver the files after all integrity checks pass.
+- The mandatory Final language check below applies to newly written Dutch chat text. Target-language test content is allowed and must remain verbatim in that language; never translate or correct it during reordering. Only deliver the files after all integrity checks pass.
 
 ## Final language check
 

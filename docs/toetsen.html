@@ -25,7 +25,7 @@
  <section class="hero">
   <p class="eyebrow">Thema</p>
   <h1>Toetsen</h1>
-  <p class="lead">Skills voor het herstructureren van toetsen en het maken van een nieuwe versie met behoud van de oorspronkelijke inhoud.</p>
+  <p class="lead">Skills voor het maken, controleren en herstructureren van toetsen en antwoordmodellen, afgestemd op vak, niveau en leerjaar.</p>
  </section>
   <nav class="skill-slider" aria-label="Navigeer naar een skill">
   <button class="slider-arrow slider-prev" type="button" aria-label="Vorige skills">‹</button>
@@ -34,6 +34,26 @@
     <h3>Tweede versie</h3>
     <p>Herstructureert de vragen van een toets zonder iets te wijzigen.</p>
     <a class="button" href="#tweede-versie">Ga naar deze skill</a>
+   </article>
+   <article class="skill-card slider-card">
+    <h3>De Nakijkmodelbouwer</h3>
+    <p>Maak een nakijkmodel voor een aangeleverde toets</p>
+    <a class="button" href="#de-nakijkmodelbouwer">Ga naar deze skill</a>
+   </article>
+   <article class="skill-card slider-card">
+    <h3>De Toetsmaker</h3>
+    <p>Maakt een toets van elk onderwerp op elk gewenst niveau</p>
+    <a class="button" href="#de-toetsmaker">Ga naar deze skill</a>
+   </article>
+   <article class="skill-card slider-card">
+    <h3>Tekstverklaring maken</h3>
+    <p>Maakt een tekstverklaring van jouw MVT teksten op niveau!</p>
+    <a class="button" href="#tekstverklaring-maken">Ga naar deze skill</a>
+   </article>
+   <article class="skill-card slider-card">
+    <h3>De Toetsanalist</h3>
+    <p>Is de meest kritische leerling voor jouw toets!</p>
+    <a class="button" href="#de-toetsanalist">Ga naar deze skill</a>
    </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
@@ -50,10 +70,91 @@
   </div>
  </header>
  <ul class="detail-list">
-  <li><strong>Invoer:</strong> Een Nederlandstalige toets als .doc, .docx of .pdf. Bij een andere brontaal vraagt de skill om een Nederlandstalige versie. Een origineel nakijkmodel kan optioneel als aparte bijlage in .doc, .docx of .pdf worden aangeleverd.</li>
-  <li><strong>Context vooraf:</strong> Bij meerkeuzevragen vraagt de skill of de antwoordopties ook mogen worden geschud als dat niet expliciet is aangegeven. Zonder nakijkmodel vraagt zij vóór het genereren of je er optioneel één wilt aanleveren; zonder origineel model kan geen nieuw antwoordmodel worden geleverd.</li>
-  <li><strong>Werkwijze:</strong> Structurele blokken worden als geheel verplaatst en vragen binnen een blok mogen van plek wisselen. Vragen over dezelfde bron blijven altijd samen; is dat niet te combineren met het scheiden van de blokken, dan stopt de skill voor verduidelijking. Worden de antwoordopties van meerkeuzevragen geschud, dan krijgen die opties daarna opnieuw de opeenvolgende letters A, B, C en D en wordt het antwoordmodel daarop aangepast. De toetsomschrijving blijft bovenaan en een aanwezige afsluiting blijft onderaan.</li>
-  <li><strong>Output:</strong> Altijd een .docx met de nieuwe toets. Ontbrekende of onduidelijke onderdelen van de toetsomschrijving en een ontbrekende afsluiting “Einde” of “Eind van de toets” geven een ⚠️-waarschuwing in de chat. Met een origineel nakijkmodel volgt een apart .docx-antwoordmodel. De skill controleert zin voor zin dat alle toetszinnen letterlijk identiek zijn gebleven.</li>
+  <li><strong>Invoer:</strong> een toets als .doc, .docx of .pdf, in het Nederlands of in de doeltaal van een taaltoets (MVT), zoals Engels, Frans, Duits of een andere taal. Woordjes en zinnen in de doeltaal blijven in die taal en worden niet naar het Nederlands vertaald. Een origineel nakijkmodel kan optioneel als aparte bijlage in .doc, .docx of .pdf worden aangeleverd. Andere formaten voor de toets worden niet ondersteund.</li>
+  <li><strong>Context vooraf:</strong> bevat de toets meerkeuzevragen en is niet expliciet aangegeven of de antwoordopties ook mogen worden geschud, dan vraagt de skill daarnaar vóór het genereren. Ontbreekt een nakijkmodel, dan vraagt de skill vóór het genereren of je er optioneel één wilt aanleveren. Zonder origineel nakijkmodel kan geen nieuw antwoordmodel worden geleverd; je kunt dan alleen de nieuwe toets ontvangen. Ontbrekende keuzes worden in één gecombineerde vraagronde gesteld.</li>
+  <li><strong>Werkwijze:</strong> de skill wisselt de structurele blokken, zoals open vragen, meerkeuzevragen en juist/onjuistvragen, als gehele eenheden van plek en houdt vragen van dezelfde structuur bij elkaar. Binnen een blok mag de volgorde van de vragen wel veranderen. Vragen over dezelfde bron blijven altijd als één ondeelbaar geheel bij elkaar. Is dat niet te combineren met het scheiden van de structurele blokken, dan stopt de skill voor verduidelijking zonder één van beide regels te schenden. Worden de antwoordopties van meerkeuzevragen geschud, dan krijgen ze daarna opnieuw de opeenvolgende letters A, B, C en D; de skill houdt bij welke opties en juiste antwoorden daarbij horen. De toetsomschrijving blijft bovenaan staan en een aanwezige afsluiting zoals “Einde” of “Eind van de toets” blijft onderaan staan.</li>
+  <li><strong>Output:</strong> altijd een .docx met de geherordende toets. Als één van de onderdelen van de toetsomschrijving, zoals naam, klas of toetsstof, ontbreekt of onduidelijk is, volgt een ⚠️-waarschuwing in de chat dat dit misschien nog moet worden aangepast. Ontbreekt “Einde” of “Eind van de toets” onderaan, dan volgt ook daarvoor een ⚠️-waarschuwing in de chat; deze waarschuwingen komen niet in het document. Is een origineel nakijkmodel aangeleverd, dan volgt het bijgewerkte antwoordmodel altijd als apart .docx-bestand. Zonder origineel model wordt geen antwoordmodel verzonnen of aangeleverd. Vooraf controleert de skill zin voor zin dat alle toetszinnen letterlijk identiek zijn gebleven en dat alleen de volgorde en eventueel de letters van geschudde antwoordopties zijn veranderd. Nieuw geschreven Nederlandse chattekst krijgt een grammaticale- en woordencheck; doeltaalinhoud blijft in de doeltaal.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="de-nakijkmodelbouwer">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>De Nakijkmodelbouwer</h2>
+  <p>Deze skill maakt een nakijkmodel voor een aangeleverde toets, afgestemd op het lesniveau, schoolvak, leerjaar en de gebruikte lesmethode. De vereiste antwoorddiepte neemt toe met het niveau en leerjaar. Bij bovenbouwklassen raadpleegt de skill examenblad.nl om te zien wat in het eindexamenjaar van leerlingen wordt gevraagd.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-nakijkmodelbouwer/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-nakijkmodelbouwer/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/toetsen/de-nakijkmodelbouwer">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> een toets als platte tekst of als leesbaar document, waaronder txt, md, rtf, doc, docx en pdf. Andere leesbare formaten mogen als de tekst betrouwbaar kan worden uitgelezen. Kan dat niet, dan vraagt de skill om de toets als platte tekst te plakken of als ondersteund document aan te leveren.</li>
+  <li><strong>Context vooraf:</strong> staan het lesniveau en/of leerjaar niet in het brondocument, dan vraagt de skill hier expliciet naar vóór zij aan het werk gaat. Ook naar het schoolvak en de lesmethode wordt gevraagd als die niet duidelijk zijn. De skill wacht op de antwoorden en stelt ontbrekende vragen in één gecombineerde ronde.</li>
+  <li><strong>Werkwijze:</strong> de kern van een goed antwoord wordt veeleisender naar mate het leerjaar en onderwijsniveau stijgen: een antwoord voor de mavo-brugklas mag veel basaler zijn dan voor 5 vwo. Voor bovenbouwklassen zoekt de skill naar antwoordmodellen en proefexamens op examenblad.nl voor het betreffende schoolvak en niveau, om te zien wat in het eindexamenjaar wordt gevraagd. Geraadpleegde url's worden in de chat vermeld. De antwoorden worden afgestemd op de lesmethode. Een aanwezige puntenverdeling wordt gebruikt om antwoordcomponenten te formuleren: bij een twee-puntsvraag bestaan twee verschillende componenten en wordt aangegeven welke essentiële zaken elk één punt opleveren. Meerdere juiste antwoorden of formuleringen worden waar mogelijk opgenomen. Ontbreekt een puntenverdeling, dan vermeldt de skill dat en presenteert zij geen verzonnen verdeling als bronverdeling.</li>
+  <li><strong>Output:</strong> altijd een apart .docx-bestand met het nakijkmodel, zonder de aangeleverde toets te overschrijven. Per vraag staan het verwachte antwoord en, als de bron een puntenverdeling bevat, de afzonderlijke puntcomponenten en aanvaardbare alternatieven. Nieuw geschreven Nederlandse tekst krijgt een grammaticale- en woordencheck; bij taaltoetsen worden woordjes en antwoorden in de doeltaal gecontroleerd en blijft die doeltaal behouden. Na de downloadlink en eventuele bronvermeldingen eindigt de AI-reactie met de verplichte waarschuwing hieronder.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="de-toetsmaker">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>De Toetsmaker</h2>
+  <p>Deze skill maakt een toets van elk onderwerp op elk gewenst niveau op basis van aangeleverde lesstof. De skill stemt de vragen af op het vak, het leerjaar en het onderwijsniveau en schat het aantal vragen aan de hand van de beschikbare tijd. De toets en het antwoordmodel worden als twee aparte docx-bestanden aangeleverd.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-toetsmaker/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-toetsmaker/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/toetsen/de-toetsmaker">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> lesstof in elke leesbare vorm, zoals platte tekst, documenten, spreadsheets of online links, zolang de inhoud betrouwbaar kan worden uitgelezen. Ook links naar eindtermen of andere relevante online informatie zijn mogelijk. Kan de inhoud niet worden gelezen, dan vraagt de skill om platte tekst of een toegankelijke link.</li>
+  <li><strong>Context vooraf:</strong> moeten het schoolvak, lesniveau, leerjaar en de beschikbare tijd voor de toets duidelijk zijn. Ontbreekt iets, dan vraagt de skill daarnaar vóór het genereren. Ook vraagt zij naar een goed kader als dat ontbreekt: hoeveel open vragen en meerkeuzevragen, zijn er bronnenvragen, mogen die actueel nieuws gebruiken en zijn er juist/onjuistvragen? Alle ontbrekende vragen worden in één ronde gesteld. Bij links naar eindtermen zoekt de skill online naar de exacte eindtermen voor het vak en onderwerp en vermeldt zij de geraadpleegde url's.</li>
+  <li><strong>Werkwijze:</strong> de skill schat het aantal vragen op basis van de beschikbare tijd, het leerjaar en het leerlingniveau. De vraagstelling en het vereiste denkniveau worden afgestemd op de leerlingen: brugklasleerlingen krijgen concretere taal en minder abstractie dan leerlingen in 4 mavo. Actueel nieuws wordt alleen voor bronnenvragen gebruikt als de docent dat expliciet toestaat; de bron en datum worden dan vermeld. Aan elke vraag is een aantal te verdienen punten verbonden. Het antwoordmodel is per vraag opgesplitst in de onderdelen waarmee die punten worden verdiend, met aanvaardbare alternatieven waar dat past.</li>
+  <li><strong>Output:</strong> één toets als .docx-bestand en één corresponderend antwoordmodel als apart .docx-bestand. Nieuw geschreven Nederlandse tekst krijgt een grammaticale- en woordencheck; bij taaltoetsen worden vragen, woordjes en antwoorden in de doeltaal gecontroleerd en blijft die doeltaal behouden. Vóór oplevering controleert de skill ook het geschatte aantal vragen, het gekozen kader, de beschikbare tijd, de puntentoekenning en de aansluiting tussen vragen en antwoordmodel. Na beide downloadlinks en eventuele bronvermeldingen eindigt de AI-reactie met de verplichte waarschuwing hieronder.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="tekstverklaring-maken">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Tekstverklaring maken</h2>
+  <p>Deze skill maakt een tekstverklaring van jouw MVT-teksten op niveau. De docent levert een of meer teksten of online links aan. De skill vraagt naar de doeltaal, het leerjaar, het niveau en de beschikbare tijd, en maakt één toetsversie en één apart antwoordmodel.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/tekstverklaring-maken/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/tekstverklaring-maken/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/toetsen/tekstverklaring-maken">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> teksten in elke leesbare vorm en openbaar toegankelijke online links. De skill leest de aangeleverde inhoud en vermeldt de gebruikte bron-url's. Kan een tekst niet worden gelezen, dan vraagt zij om platte tekst of een andere toegankelijke link.</li>
+  <li><strong>Context vooraf:</strong> zijn de doeltaal, het leerjaar, het niveau van de leerlingen of de beschikbare tijd niet duidelijk, dan vraagt de skill daarnaar vóór zij begint. MVT betekent moderne vreemde taal, zoals Frans, Duits of Engels, maar ook andere talen zijn mogelijk. De skill schat het aantal vragen op basis van het leerjaar, het niveau en de tijd die leerlingen hebben.</li>
+  <li><strong>Werkwijze:</strong> de skill beoordeelt of de tekst past bij het leerjaar en opleidingsniveau. Is de tekst te lastig, dan kan zij delen ervan in de doeltaal vereenvoudigen, met behoud van de betekenis; zij markeert welke delen zijn vereenvoudigd. Zij zoekt online naar andere passende teksten wanneer dat nodig of nuttig is, controleert de toegankelijkheid en vermeldt de bron-url's. De vragen en het antwoordmodel sluiten aan bij de teksten en het niveau.</li>
+  <li><strong>Output:</strong> één toetsversie als .docx-bestand en één antwoordmodel als apart .docx-bestand. Nieuw geschreven Nederlandse begeleidende tekst krijgt een grammaticale- en woordencheck. Vragen, woordjes en antwoorden in de MVT blijven in de doeltaal en worden op dat taalniveau gecontroleerd. Na beide downloadlinks en bronvermeldingen eindigt de AI-reactie met de verplichte waarschuwing hieronder.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="de-toetsanalist">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>De Toetsanalist</h2>
+  <p>Deze skill beoordeelt jouw toets als een kritische leerling. Zij controleert de duidelijkheid van alle vragen en opdrachten, doet verbetersuggesties en beoordeelt de punten per vraag. De analyse eindigt altijd met vijf proefleerlingen die de toets vanuit verschillende perspectieven maken.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-toetsanalist/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/de-toetsanalist/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/toetsen/de-toetsanalist">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> een toets in een willekeurig leesbaar tekstformaat, waaronder platte tekst, txt, md, rtf, doc, docx en pdf. Kan de toets niet betrouwbaar worden uitgelezen, dan vraagt de skill om platte tekst of een leesbaar document.</li>
+  <li><strong>Context vooraf:</strong> de skill leest alle vragen, opdrachten en puntenaanduidingen. Bij een onduidelijke vraag of opdracht vraagt zij gericht door, bijvoorbeeld of zij de bedoeling goed begrijpt en of een andere formulering handiger is. Informatie die ontbreekt om de duidelijkheid of punten goed te beoordelen, wordt waar mogelijk in één vraagronde opgevraagd.</li>
+  <li><strong>Werkwijze:</strong> elke onduidelijke vraag wordt benoemd met een concrete verbetersuggestie of verduidelijkingsvraag. Ontbreekt een puntenaantal bij een vraag, dan doet de skill een onderbouwd voorstel. Zijn de genoemde punten duidelijk te laag of te hoog, dan stelt zij een gerichte vraag of doet zij een onderbouwd alternatief. De brontekst wordt niet stilletjes aangepast.</li>
+  <li><strong>Output:</strong> een analyse als platte tekst in de chat. Deze eindigt altijd met vijf fictieve proefleerlingen die alle vragen beantwoorden: een Nederlandstalige jongen, een meisje met niet-Nederlandse achtergrond, een jongen met dyslexie, een meisje met autisme en een meisje met hoogbegaafdheid. De namen zijn bij elke nieuwe analyse anders en het profiel staat erachter tussen haakjes. Nieuw geschreven Nederlandse tekst krijgt een grammaticale- en woordencheck; antwoorden in een MVT blijven in de doeltaal. Na de vijfde leerling eindigt de AI-reactie met de verplichte waarschuwing hieronder.</li>
+  <li><strong>Verplichte AI-disclaimer:</strong> ⚠️ *AI output maakt altijd fouten. Je bent als expert zelf verantwoordelijk de feiten nogmaals te controleren voordat je de tekst gebruikt.*</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>

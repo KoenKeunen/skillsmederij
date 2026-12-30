@@ -48,6 +48,10 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 | Skill | Werking |
 |---|---|
 | [Tweede versie](skills/toetsen/tweede-versie/README.md) | Herstructureert de vragen van een toets zonder iets te wijzigen. |
+| [De Nakijkmodelbouwer](skills/toetsen/de-nakijkmodelbouwer/README.md) | Maak een nakijkmodel voor een aangeleverde toets |
+| [De Toetsmaker](skills/toetsen/de-toetsmaker/README.md) | Maakt een toets van elk onderwerp op elk gewenst niveau |
+| [Tekstverklaring maken](skills/toetsen/tekstverklaring-maken/README.md) | Maakt een tekstverklaring van jouw MVT teksten op niveau! |
+| [De Toetsanalist](skills/toetsen/de-toetsanalist/README.md) | Is de meest kritische leerling voor jouw toets! |
 
 Elke skill-map bevat een Engelstalige `SKILL.md` met de werkinstructies en een Nederlandstalige `README.md` met invoergrenzen, contextvragen, installatie en een downloadlink voor een zip van alleen die skill.
 
