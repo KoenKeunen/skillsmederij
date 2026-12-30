@@ -25,7 +25,7 @@
  <section class="hero">
   <p class="eyebrow">Thema</p>
   <h1>Presenteren</h1>
-  <p class="lead">Skills voor het maken van presentaties. Van teksten, audiofragmenten of andere data naar compacte slides met de belangrijkste hoofdlijnen.</p>
+  <p class="lead">Skills voor het maken en verbeiden van presentaties, van compacte slides tot extra voorbeelden in de opmerkingen.</p>
  </section>
   <nav class="skill-slider" aria-label="Navigeer naar een skill">
   <button class="slider-arrow slider-prev" type="button" aria-label="Vorige skills">‹</button>
@@ -34,6 +34,11 @@
     <h3>PowerPointmaker</h3>
     <p>Maak een PowerPoint op basis van bronnen.</p>
     <a class="button" href="#powerpointmaker">Ga naar deze skill</a>
+   </article>
+   <article class="skill-card slider-card">
+    <h3>De opfleurder</h3>
+    <p>Zet bij elke slide in je powerpoint online leuke, orginele pakkende voorbeelden!</p>
+    <a class="button" href="#de-opfleurder">Ga naar deze skill</a>
    </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
@@ -55,6 +60,25 @@
   <li><strong>Werkwijze:</strong> de skill selecteert de belangrijkste data en hoofdlijnen uit de bronnen en gebruikt een aangeleverde lege template voor de opmaak, of genereert zelf een passende layout. Waar de inhoud een afbeelding verduidelijkt, zoekt zij een relevante open source of vrij gelicenseerde afbeelding en controleert zij de gebruikslicentie. Elke afbeelding wordt vóór plaatsing gecomprimeerd of geconverteerd naar WebP. De exacte bron-url komt in de opmerkingen van de slide; waar beschikbaar worden ook de directe afbeeldings-url, maker en licentie vermeld. Zonder geschikte gecontroleerde afbeelding gebruikt de skill een Nederlandse placeholder.</li>
   <li><strong>Output:</strong> standaard een .pptx-bestand; in een Google-omgeving een Google Slides-formaat of duidelijke instructies voor Google Slides. De presentatie heeft het door jou gekozen aantal slides en de gekozen tekstvorm: alleen steekwoorden of steekwoorden met beknopte uitleg. Op de eerste slide staat onder de titel en subtitel de verplichte AI-disclaimer, niet op de laatste slide. Vóór oplevering controleert de skill het slideaantal, de tekstvorm, de WebP-afbeeldingen, de bron-url's in de opmerkingen en of het bestand correct opent.</li>
   <li><strong>Verplichte AI-disclaimer:</strong> AI-gegenereerd: AI maakt fouten; je bent als maker als expert zelf verantwoordelijk voor de inhoudelijke controle.</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="docs-skill" id="de-opfleurder">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>De opfleurder</h2>
+  <p>Deze skill voegt aan elke slide van een PowerPoint of Google Slides-presentatie drie grappige, opvallende of opmerkelijke voorbeelden toe in de opmerkingen. De voorbeelden komen uit het nieuws of de geschiedenis en passen bij de stof en doelgroep van de slide. De dia’s zelf blijven ongewijzigd.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/de-opfleurder/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/presenteren/de-opfleurder/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/presenteren/de-opfleurder">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> een PowerPoint als .pptx-bestand of een Google Slides-presentatie als bestand of toegankelijke link. Andere formaten worden pas verwerkt nadat ze naar een ondersteund formaat zijn omgezet.</li>
+  <li><strong>Context vooraf:</strong> de skill bepaalt de doelgroep uit je aanroep en de inhoud van de presentatie. Is de doelgroep niet genoemd of lastig te bepalen, dan vraagt zij vóór het genereren naar de doelgroep, leeftijdsgroep en context. Zij start pas als die duidelijk is. Is de stof van een slide niet betrouwbaar te bepalen, dan stelt zij een gerichte verduidelijkingsvraag.</li>
+  <li><strong>Werkwijze:</strong> per slide leest de skill de titel, tekst en eventuele bestaande opmerkingen. Zij zoekt online naar precies drie grappige, opvallende of opmerkelijke voorbeelden uit betrouwbare nieuws- of historische bronnen. Elk voorbeeld krijgt een korte verteltip en een bron-url in de opmerkingen. Voor kinderen worden geen gewelddadige, enge of anderszins ongeschikte voorbeelden gebruikt. Zijn er geen drie geschikte gecontroleerde voorbeelden, dan stopt de skill met een toelichting in plaats van de lijst op te vullen.</li>
+  <li><strong>Output:</strong> dezelfde presentatie in het oorspronkelijke formaat, met uitsluitend gewijzigde opmerkingen. Alle dia’s, de volgorde, teksten, afbeeldingen en opmaak blijven behouden. Bestaande opmerkingen blijven behouden; een eerder Opfleurer-blok wordt vervangen door de nieuwe drie voorbeelden. De skill levert een bewerkte kopie en controleert dat elke slide exact drie voorbeelden heeft, dat alle bron-url's aanwezig zijn en dat het bestand correct opent.</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>

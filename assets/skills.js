@@ -30,6 +30,7 @@
     { name: 'financiele-trends', path: 'skills/analyseren/financiele-trends/README.md', theme: 'analyseren' },
     { name: 'tabel-generator', path: 'skills/analyseren/tabel-generator/README.md', theme: 'analyseren' },
     { name: 'powerpointmaker', path: 'skills/presenteren/powerpointmaker/README.md', theme: 'presenteren' },
+    { name: 'de-opfleurder', path: 'skills/presenteren/de-opfleurder/README.md', theme: 'presenteren' },
     { name: 'tweede-versie', path: 'skills/toetsen/tweede-versie/README.md', theme: 'toetsen' },
     { name: 'de-nakijkmodelbouwer', path: 'skills/toetsen/de-nakijkmodelbouwer/README.md', theme: 'toetsen' },
     { name: 'de-toetsmaker', path: 'skills/toetsen/de-toetsmaker/README.md', theme: 'toetsen' },

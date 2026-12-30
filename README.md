@@ -42,6 +42,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 | Skill | Werking |
 |---|---|
 | [PowerPointmaker](skills/presenteren/powerpointmaker/README.md) | Maak een PowerPoint op basis van bronnen. |
+| [De opfleurder](skills/presenteren/de-opfleurder/README.md) | Zet bij elke slide in je powerpoint online leuke, orginele pakkende voorbeelden! |
 
 ### Toetsen
 
