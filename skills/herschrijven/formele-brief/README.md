@@ -1,12 +1,12 @@
 ---
-name: maak-formele-brief
-title: Maak formele brief
+name: formele-brief
+title: Formele brief
 theme: herschrijven
 theme_title: Herschrijven
 short_description: Herschrijft je tekst naar een formele brief in docx formaat.
 ---
 
-# Maak formele brief
+# Formele brief
 
 Deze skill herschrijft een aangeleverde brief of tekst naar een formele Nederlandse zakelijke brief. De output is altijd een .docx-bestand in correcte formele opmaak, volgens de vaste Nederlandse briefopbouw. Ontbrekende gegevens zoals de aanhef, een adres of de datum verschijnen als invul-template in de brief, bijvoorbeeld "Beste <Naam>,".
 
@@ -20,7 +20,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 **Output:** altijd een .docx-bestand met de complete formele Nederlandstalige brief in correcte opmaak (A4, één standaardlettertype, links uitgelijnde blokken, een witregel tussen alinea's en het onderwerp vet). De skill gebruikt daarvoor bij voorkeur de ingebouwde document-/canvasfunctie van de app (zoals Mistral Vibe, Lumo Creations, Copilot Pages of Claude Docs) en exporteert van daaruit naar Word. Gegevens die na de vragen nog ontbreken, staan als invul-template tussen hoekhaken in de brief, bijvoorbeeld "Beste <Naam>,", "<Plaats>, <datum>" of "<Straat en huisnummer>". Bij het docx-bestand volgt in de chat een korte toelichting met de templates die je nog zelf moet invullen. Kan de app technisch geen docx maken, dan meldt de skill dat expliciet en levert zij de volledige brief als tekst aan om in Word te plakken.
 
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/maak-formele-brief).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/formele-brief).
 
 ## Installeren in je chatbot
 
@@ -36,11 +36,11 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 ## Gebruik je een coding-agent of CLI?
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill maak-formele-brief --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief --agent <claude-code|codex|gemini-cli|github-copilot|mistral-vibe>
 ```
 
 Of installeer direct vanuit deze repository:
 
 ```bash
-npx -y skills add KoenKeunen/skillsmederij --skill maak-formele-brief -y
+npx -y skills add KoenKeunen/skillsmederij --skill formele-brief -y
 ```

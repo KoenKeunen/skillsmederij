@@ -1,5 +1,5 @@
 ---
-name: maak-formele-brief
+name: formele-brief
 description: Use when the user wants to rewrite a supplied letter or text into a formal Dutch business letter. The output is always formal and is always delivered as a .docx file with correct formal formatting. Takes over letterhead details (addresses, place and date, subject, salutation, closing) from docx or pdf input and inserts <placeholders> for missing data. Accepts only text input in txt, doc, docx, pdf, md, or rtf format.
 ---
 
