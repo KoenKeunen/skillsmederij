@@ -21,8 +21,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 | Skill | Werking |
 |---|---|
-| [Korte samenvatting](skills/samenvatten/korte-samenvatting/README.md) | Vat een tekst samen in ongeveer 5% van het aantal woorden van de originele tekst, met een oplossing van maximaal één zin voor zeer korte teksten. |
-| [Gedetailleerde samenvatting](skills/samenvatten/gedetailleerde-samenvatting/README.md) | Vat een tekst samen in ongeveer 20% van het aantal woorden van de originele tekst, met hoofdzaken en belangrijke details. |
+| [Tekst samenvatten](skills/samenvatten/tekst-samenvatten/README.md) | Vat een tekst samen in de gewenste lengte, schrijfstijl en vorm. |
 | [Kinder-samenvatting](skills/samenvatten/kinder-samenvatting/README.md) | Stemt een samenvatting volledig af op de exacte leeftijd van het kind. |
 | [Brief inkorten](skills/samenvatten/brief-inkorten/README.md) | Vat een aangeleverde brief samen in een docx met behoud van schrijfstijl. |
 

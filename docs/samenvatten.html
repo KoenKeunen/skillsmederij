@@ -31,14 +31,9 @@
   <button class="slider-arrow slider-prev" type="button" aria-label="Vorige skills">‹</button>
   <div class="slider-track">
    <article class="skill-card slider-card">
-    <h3>Korte samenvatting</h3>
-    <p>Vat een tekst samen in ongeveer 5% van het aantal woorden van de originele tekst. Voor teksten onder ongeveer 200 woorden geldt een oplossing van maximaal één zin.</p>
-    <a class="button" href="#korte-samenvatting">Ga naar deze skill</a>
-   </article>
-   <article class="skill-card slider-card">
-    <h3>Gedetailleerde samenvatting</h3>
-    <p>Vat een tekst samen in ongeveer 20% van het aantal woorden van de originele tekst. Hoofdzaken en belangrijke details blijven behouden.</p>
-    <a class="button" href="#gedetailleerde-samenvatting">Ga naar deze skill</a>
+    <h3>Tekst samenvatten</h3>
+    <p>Vat een tekst samen in de gewenste lengte, schrijfstijl en vorm.</p>
+    <a class="button" href="#tekst-samenvatten">Ga naar deze skill</a>
    </article>
    <article class="skill-card slider-card">
     <h3>Kinder-samenvatting</h3>
@@ -53,41 +48,25 @@
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
  </nav>
-<section class="docs-skill" id="korte-samenvatting">
+<section class="docs-skill" id="tekst-samenvatten">
  <header>
   <p class="eyebrow">Skill</p>
-  <h2>Korte samenvatting</h2>
-  <p>De skill telt de woorden van de bron en houdt ongeveer 5% van dat aantal aan voor de samenvatting. Bij een tekst onder ongeveer 200 woorden legt zij uit dat 5% niet zinvol is en geeft zij maximaal één zin met een korte toelichting.</p>
+  <h2>Tekst samenvatten</h2>
+  <p>De skill vat een tekst samen in de gewenste lengte, schrijfstijl en outputvorm. Standaard is de samenvatting 20% van de originele tekst, maar als dat niet duidelijk is vraagt de skill ernaar. Je kiest ook zelf of je de samenvatting als tekst in de chat wilt, of direct als doc- of pdf-bestand.</p>
   <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/korte-samenvatting/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/korte-samenvatting/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/korte-samenvatting">Download zip</a>
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/tekst-samenvatten/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/tekst-samenvatten/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/tekst-samenvatten">Download zip</a>
   </div>
  </header>
  <ul class="detail-list">
-  <li><strong>Invoer:</strong> Alleen txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund.</li>
-  <li><strong>Context vooraf:</strong> Vooraf vraagt de skill naar de beoogde lezer, gewenste toon en gewenste outputvorm en wacht op ontbrekende antwoorden.</li>
-  <li><strong>Output:</strong> Een bondige Nederlandstalige samenvatting van ongeveer 5%, of maximaal één zin bij een zeer korte bron.</li>
+  <li><strong>Invoer:</strong> Een aangeleverde tekst als platte tekst of bijlage (bijvoorbeeld txt, doc, docx, pdf, md of rtf); Excel en PowerPoint worden niet ondersteund.</li>
+  <li><strong>Context vooraf:</strong> Zijn de gewenste lengte, schrijfstijl of outputvorm niet duidelijk, dan vraagt de skill daarnaar in één gecombineerde vraagronde en wacht op het antwoord. Standaard is 20% van de originele tekst, behoud van de oorspronkelijke schrijfstijl en platte tekst in de chat.</li>
+  <li><strong>Output:</strong> Een Nederlandstalige samenvatting in exact de gekozen vorm: tekst in de chat, een doc-bestand of een pdf-bestand. Hoofdzaken en essentiële informatie blijven behouden en er worden geen nieuwe feiten toegevoegd. Voorafgaand vindt een grammaticale- en taalcheck plaats.</li>
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
-</section><section class="docs-skill" id="gedetailleerde-samenvatting">
- <header>
-  <p class="eyebrow">Skill</p>
-  <h2>Gedetailleerde samenvatting</h2>
-  <p>De skill brengt de hoofdzaken en belangrijkste details terug in een overzichtelijke structuur. De gewenste lezer, toon en outputvorm bepalen hoe die details worden gepresenteerd.</p>
-  <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/gedetailleerde-samenvatting/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/samenvatten/gedetailleerde-samenvatting/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/samenvatten/gedetailleerde-samenvatting">Download zip</a>
-  </div>
- </header>
- <ul class="detail-list">
-  <li><strong>Invoer:</strong> Alleen txt, doc, docx, pdf, md en rtf. Excel en PowerPoint worden niet ondersteund.</li>
-  <li><strong>Context vooraf:</strong> Vooraf vraagt de skill naar de beoogde lezer, gewenste toon en gewenste outputvorm en wacht op ontbrekende antwoorden.</li>
-  <li><strong>Output:</strong> Een gestructureerde Nederlandstalige samenvatting van ongeveer 20% van het aantal woorden van de originele tekst.</li>
- </ul>
- <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
-</section><section class="docs-skill" id="kinder-samenvatting">
+</section>
+<section class="docs-skill" id="kinder-samenvatting">
  <header>
   <p class="eyebrow">Skill</p>
   <h2>Kinder-samenvatting</h2>
