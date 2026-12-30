@@ -1,8 +1,8 @@
 ---
 name: betalingsherinnering
 title: Betalingsherinnering
-theme: herschrijven
-theme_title: Herschrijven
+theme: schrijven
+theme_title: Schrijven
 short_description: Herinnert in verschillende trappen (tot aan incasso) tot betaling.
 ---
 
@@ -20,7 +20,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 **Output:** platte tekst in de chatbot zelf. Persoonsgegevens worden vervangen door templates zoals <bankrekeningnummer>, <adres>, <postcode>, <naam> en <emailadres>; niet-persoonlijke gegevens zoals het bedrag, de factuurdatum en de betaaldatum mogen wel worden gebruikt. Onder de herinnering staat een korte toelichting met de templates die je zelf moet invullen.
 
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/betalingsherinnering).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/schrijven/betalingsherinnering).
 
 ## Installeren in je chatbot
 

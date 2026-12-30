@@ -1,10 +1,17 @@
 # Skillsmederij
 
-Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat skills in vier thema's: herschrijven, samenvatten, analyseren en presenteren. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot, Mistral Vibe en Proton Lumo en voor coding-agents met CLI-ondersteuning.
+Skillsmederij is een open verzameling Agent Skills in het universele `SKILL.md`-formaat van [agentskills.io](https://agentskills.io). De repository bevat skills in zes thema's: schrijven, herschrijven, samenvatten, analyseren, presenteren en toetsen. De skills zijn bedoeld voor chatbots zoals Claude, ChatGPT, Gemini, Microsoft Copilot, Mistral Vibe en Proton Lumo en voor coding-agents met CLI-ondersteuning.
 
 AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.
 
 ## Thema's en skills
+
+### Schrijven
+
+| Skill | Werking |
+|---|---|
+| [De notulist](skills/schrijven/de-notulist/README.md) | Zet ruwe notulen om naar gestructureerde professionele notulen. |
+| [Betalingsherinnering](skills/schrijven/betalingsherinnering/README.md) | Herinnert in verschillende trappen (tot aan incasso) tot betaling. |
 
 ### Herschrijven
 
@@ -14,8 +21,6 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 | [Informele brief](skills/herschrijven/informele-brief/README.md) | Herschrijft je tekst naar een informele docx brief voor jouw doelgroep. |
 | [De professor](skills/herschrijven/de-professor/README.md) | Factcheckt je tekst en voorziet die van wetenschappelijke feiten. |
 | [Andere doelgroep](skills/herschrijven/andere-doelgroep/README.md) | Past de schrijfstijl van je tekst aan voor een specifieke doelgroep. |
-| [De notulist](skills/herschrijven/de-notulist/README.md) | Zet ruwe notulen om naar gestructureerde professionele notulen. |
-| [Betalingsherinnering](skills/herschrijven/betalingsherinnering/README.md) | Herinnert in verschillende trappen (tot aan incasso) tot betaling. |
 
 ### Samenvatten
 
@@ -37,6 +42,12 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 | Skill | Werking |
 |---|---|
 | [Pptx-generator](skills/presenteren/pptx-generator/README.md) | Maakt een compacte PowerPoint of Google Slides-presentatie van de belangrijkste data en hoofdlijnen. |
+
+### Toetsen
+
+| Skill | Werking |
+|---|---|
+| [Tweede versie](skills/toetsen/tweede-versie/README.md) | Herstructureert de vragen van een toets zonder iets te wijzigen. |
 
 Elke skill-map bevat een Engelstalige `SKILL.md` met de werkinstructies en een Nederlandstalige `README.md` met invoergrenzen, contextvragen, installatie en een downloadlink voor een zip van alleen die skill.
 
@@ -81,15 +92,19 @@ skillsmederij/
 │   ├── style.css
 │   └── skillsmederij-logo.svg
 ├── docs/
+│   ├── schrijven.html
 │   ├── herschrijven.html
 │   ├── samenvatten.html
 │   ├── analyseren.html
-│   └── presenteren.html
+│   ├── presenteren.html
+│   └── toetsen.html
 ├── skills/
+│   ├── schrijven/
 │   ├── herschrijven/
 │   ├── samenvatten/
 │   ├── analyseren/
-│   └── presenteren/
+│   ├── presenteren/
+│   └── toetsen/
 └── .agents/
     └── README.md
 ```

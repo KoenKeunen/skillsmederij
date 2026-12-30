@@ -260,6 +260,26 @@ p {
   gap: 1.2rem;
 }
 
+.card-grid.theme-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.theme-row + .theme-row {
+  margin-top: 1.2rem;
+}
+
+@media (max-width: 900px) {
+  .card-grid.theme-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .card-grid.theme-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 .skill-card {
   display: flex;
   flex-direction: column;

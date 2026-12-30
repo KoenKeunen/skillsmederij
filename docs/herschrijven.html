@@ -50,16 +50,6 @@
     <p>Past de schrijfstijl van je tekst aan voor een specifieke doelgroep.</p>
     <a class="button" href="#andere-doelgroep">Ga naar deze skill</a>
    </article>
-   <article class="skill-card slider-card">
-    <h3>De notulist</h3>
-    <p>Zet ruwe notulen om naar gestructureerde professionele notulen.</p>
-    <a class="button" href="#de-notulist">Ga naar deze skill</a>
-   </article>
-   <article class="skill-card slider-card">
-    <h3>Betalingsherinnering</h3>
-    <p>Herinnert in verschillende trappen (tot aan incasso) tot betaling.</p>
-    <a class="button" href="#betalingsherinnering">Ga naar deze skill</a>
-   </article>
   </div>
   <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
  </nav>
@@ -138,44 +128,8 @@
  </ul>
  <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
 </section>
-<section class="docs-skill" id="de-notulist">
- <header>
-  <p class="eyebrow">Skill</p>
-  <h2>De notulist</h2>
-  <p>De skill zet ruwe aantekeningen van een meeting om naar gestructureerde professionele notulen als .docx in een tabel, met aanwezigheden, bespreekpunten en actiepunten met eigenaar. In de chat volgt uitleg over wat is ingekort of uitgebreid.</p>
-  <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/de-notulist/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/de-notulist/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/de-notulist">Download zip</a>
-  </div>
- </header>
- <ul class="detail-list">
-  <li><strong>Invoer:</strong> Ruwe aantekeningen als platte tekst in de chat of als bijlage (bijvoorbeeld txt, md, docx, pdf of rtf).</li>
-  <li><strong>Context vooraf:</strong> Na de analyse volgt één ronde vragen over wat nog onduidelijk is voor strakke notulen, zoals namen, datum en tijd, eigenaren van actiepunten en besluiten.</li>
-  <li><strong>Werkwijze:</strong> Langdradige of dubbele bewoordingen worden efficiënt verwoord en steekwoordsgewijze aantekeningen juist verduidelijkt; actiepunten krijgen altijd een eigenaar.</li>
-  <li><strong>Output:</strong> Altijd een .docx met de notulen als gestructureerde tabel (datum en tijd, aanwezig/afwezig met of zonder kennisgeving, korte en langere bespreekpunten, actiepunten met eigenaar, wvttk), plus een begeleidende uitleg in de chat over de belangrijkste inkortingen en uitbreidingen.</li>
- </ul>
- <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
-</section>
-<section class="docs-skill" id="betalingsherinnering">
- <header>
-  <p class="eyebrow">Skill</p>
-  <h2>Betalingsherinnering</h2>
-  <p>De skill herschrijft aangeleverde betalingsgegevens naar een herinnering in de juiste trap (eerste, tweede of incassobureau), met een toon die altijd professioneel en vriendelijk blijft. Persoonsgegevens worden nooit in de output gebruikt.</p>
-  <div class="card-actions">
-   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/betalingsherinnering/SKILL.md">Bekijk SKILL.md</a>
-   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/herschrijven/betalingsherinnering/README.md">Nederlandse README</a>
-   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/betalingsherinnering">Download zip</a>
-  </div>
- </header>
- <ul class="detail-list">
-  <li><strong>Invoer:</strong> Aangeleverde betalingsinformatie als platte tekst of bijlage: bedrag, factuurdatum en -nummer, geleverde dienst en uiterste betaaldatum.</li>
-  <li><strong>Context vooraf:</strong> De skill vraagt altijd eerst welke trap geldt (eerste herinnering, tweede herinnering of incassobureau) en in één ronde naar ontbrekende essentiële details; pas daarna wordt de herinnering geschreven.</li>
-  <li><strong>Werkwijze:</strong> De toon wordt per trap vriendelijk-dringender maar blijft professioneel en vriendelijk. Persoonsgegevens worden nooit gebruikt; bij aanlevering volgt een waarschuwing dat dit persoonsgegevens zijn die je beter niet in een chatbot deelt.</li>
-  <li><strong>Output:</strong> Platte tekst in de chatbot, waarin persoonsgegevens zijn vervangen door templates zoals &lt;bankrekeningnummer&gt;, &lt;adres&gt;, &lt;postcode&gt;, &lt;naam&gt; en &lt;emailadres&gt;, met een korte toelichting eronder.</li>
- </ul>
- <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
-</section>
+
+
 <section class="theme-section" id="installeren">
   <div class="theme-heading"><div><p class="eyebrow">Aan de slag</p><h2>Installeren in je chatbot</h2></div><p>Download de zip van een skill en gebruik de instructie voor jouw app. Je kunt de instructie ook door de chatapp laten voorlezen en uitvoeren.</p></div>
   <div data-include="../assets/installatie-tabel.html"><noscript><p><em>Schakel JavaScript in om de installatietabel te zien, of bekijk de instructies op <a href="https://github.com/KoenKeunen/skillsmederij">GitHub</a>.</em></p></noscript></div>

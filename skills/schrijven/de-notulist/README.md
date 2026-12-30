@@ -1,8 +1,8 @@
 ---
 name: de-notulist
 title: De notulist
-theme: herschrijven
-theme_title: Herschrijven
+theme: schrijven
+theme_title: Schrijven
 short_description: Zet ruwe notulen om naar gestructureerde professionele notulen.
 ---
 
@@ -20,7 +20,7 @@ AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doe
 
 **Output:** altijd een .docx-bestand waarin de notulen als gestructureerde tabel staan: meetinggegevens (datum en tijd), aanwezigheden (aanwezig, afwezig met kennisgeving, afwezig zonder kennisgeving), korte bespreekpunten, langere bespreekpunten, actiepunten en to-do's met eigenaar, en wvttk. De skill gebruikt daarvoor bij voorkeur de ingebouwde document-/canvasfunctie van de app (zoals Mistral Vibe, Lumo Creations, Copilot Pages of Claude Docs). Als begeleidende tekst volgt in de chat uitleg van de belangrijkste ingekorte of juist uitgebreide stukken, zodat je goed ziet wat je zelf nog moet aanscherpen. Kan de app technisch geen docx maken, dan meldt de skill dat expliciet en levert zij de gestructureerde notulen als tekst aan.
 
-**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/herschrijven/de-notulist).
+**Download:** [download de zip van alleen deze skill-map](https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/schrijven/de-notulist).
 
 ## Installeren in je chatbot
 

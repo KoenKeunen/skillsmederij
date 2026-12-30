@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Skills en installatie-instructies voor het thema Toetsen in Skillsmederij.">
+ <title>Toetsen — SkillSmederij</title>
+ <link rel="icon" href="../assets/skillsmederij-logo.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhoud">Direct naar de inhoud</a>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="../index.html"><img src="../assets/skillsmederij-logo.svg" alt="" width="42" height="42">SkillSmederij</a>
+  <nav class="site-nav" aria-label="Hoofdnavigatie">
+   <ul>
+    <li><a href="https://github.com/KoenKeunen/skillsmederij">GitHub</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="inhoud">
+ <nav aria-label="Kruimelpad"><a href="../index.html">SkillSmederij</a> / Toetsen</nav>
+ <section class="hero">
+  <p class="eyebrow">Thema</p>
+  <h1>Toetsen</h1>
+  <p class="lead">Skills voor het herstructureren van toetsen en het maken van een nieuwe versie met behoud van de oorspronkelijke inhoud.</p>
+ </section>
+  <nav class="skill-slider" aria-label="Navigeer naar een skill">
+  <button class="slider-arrow slider-prev" type="button" aria-label="Vorige skills">‹</button>
+  <div class="slider-track">
+   <article class="skill-card slider-card">
+    <h3>Tweede versie</h3>
+    <p>Herstructureert de vragen van een toets zonder iets te wijzigen.</p>
+    <a class="button" href="#tweede-versie">Ga naar deze skill</a>
+   </article>
+  </div>
+  <button class="slider-arrow slider-next" type="button" aria-label="Volgende skills">›</button>
+ </nav>
+<section class="docs-skill" id="tweede-versie">
+ <header>
+  <p class="eyebrow">Skill</p>
+  <h2>Tweede versie</h2>
+  <p>Deze skill herstructureert de vragen van een toets zonder iets te wijzigen. De skill wisselt blokken en vragen van plek, houdt vragen over dezelfde bron bij elkaar en levert altijd een nieuwe toets als .docx. Met een aangeleverd nakijkmodel maakt zij ook een aangepast antwoordmodel als apart .docx-bestand.</p>
+  <div class="card-actions">
+   <a class="button" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/tweede-versie/SKILL.md">Bekijk SKILL.md</a>
+   <a class="button secondary" href="https://github.com/KoenKeunen/skillsmederij/blob/main/skills/toetsen/tweede-versie/README.md">Nederlandse README</a>
+   <a class="button secondary" href="https://download-directory.github.io/?url=https://github.com/KoenKeunen/skillsmederij/tree/main/skills/toetsen/tweede-versie">Download zip</a>
+  </div>
+ </header>
+ <ul class="detail-list">
+  <li><strong>Invoer:</strong> Een Nederlandstalige toets als .doc, .docx of .pdf. Bij een andere brontaal vraagt de skill om een Nederlandstalige versie. Een origineel nakijkmodel kan optioneel als aparte bijlage in .doc, .docx of .pdf worden aangeleverd.</li>
+  <li><strong>Context vooraf:</strong> Bij meerkeuzevragen vraagt de skill of de antwoordopties ook mogen worden geschud als dat niet expliciet is aangegeven. Zonder nakijkmodel vraagt zij vóór het genereren of je er optioneel één wilt aanleveren; zonder origineel model kan geen nieuw antwoordmodel worden geleverd.</li>
+  <li><strong>Werkwijze:</strong> Structurele blokken worden als geheel verplaatst en vragen binnen een blok mogen van plek wisselen. Vragen over dezelfde bron blijven altijd samen; is dat niet te combineren met het scheiden van de blokken, dan stopt de skill voor verduidelijking. Worden de antwoordopties van meerkeuzevragen geschud, dan krijgen die opties daarna opnieuw de opeenvolgende letters A, B, C en D en wordt het antwoordmodel daarop aangepast. De toetsomschrijving blijft bovenaan en een aanwezige afsluiting blijft onderaan.</li>
+  <li><strong>Output:</strong> Altijd een .docx met de nieuwe toets. Ontbrekende of onduidelijke onderdelen van de toetsomschrijving en een ontbrekende afsluiting “Einde” of “Eind van de toets” geven een ⚠️-waarschuwing in de chat. Met een origineel nakijkmodel volgt een apart .docx-antwoordmodel. De skill controleert zin voor zin dat alle toetszinnen letterlijk identiek zijn gebleven.</li>
+ </ul>
+ <p class="language-rule">AI maakt altijd fouten. Een skill helpt je om sneller 70-80% van het werk te doen met minder fouten dan met een normale prompt. Jij als expert bent zelf verantwoordelijk voor inhoudelijke redactie en feitencontrole van die overige 20%.</p>
+</section>
+<section class="theme-section" id="installeren">
+  <div class="theme-heading"><div><p class="eyebrow">Aan de slag</p><h2>Installeren in je chatbot</h2></div><p>Download de zip van een skill en gebruik de instructie voor jouw app. Je kunt de instructie ook door de chatapp laten voorlezen en uitvoeren.</p></div>
+  <div data-include="../assets/installatie-tabel.html"><noscript><p><em>Schakel JavaScript in om de installatietabel te zien, of bekijk de instructies op <a href="https://github.com/KoenKeunen/skillsmederij">GitHub</a>.</em></p></noscript></div>
+ </section>
+</main>
+<footer class="site-footer">
+ <div class="footer-inner">
+  <p>Skillsmederij · open Agent Skills onder de <a href="../LICENSE">MIT-licentie</a>.</p>
+  <p><a href="https://github.com/KoenKeunen/skillsmederij">Bekijk de repository op GitHub</a></p>
+ </div>
+</footer>
+ <script src="../assets/skills.js"></script>
+ <script src="../assets/include.js"></script>
+</body>
+</html>

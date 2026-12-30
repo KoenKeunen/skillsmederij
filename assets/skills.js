@@ -23,13 +23,14 @@
     { name: 'informele-brief', path: 'skills/herschrijven/informele-brief/README.md', theme: 'herschrijven' },
     { name: 'de-professor', path: 'skills/herschrijven/de-professor/README.md', theme: 'herschrijven' },
     { name: 'andere-doelgroep', path: 'skills/herschrijven/andere-doelgroep/README.md', theme: 'herschrijven' },
-    { name: 'de-notulist', path: 'skills/herschrijven/de-notulist/README.md', theme: 'herschrijven' },
-    { name: 'betalingsherinnering', path: 'skills/herschrijven/betalingsherinnering/README.md', theme: 'herschrijven' },
+    { name: 'de-notulist', path: 'skills/schrijven/de-notulist/README.md', theme: 'schrijven' },
+    { name: 'betalingsherinnering', path: 'skills/schrijven/betalingsherinnering/README.md', theme: 'schrijven' },
     { name: 'tekst-samenvatten', path: 'skills/samenvatten/tekst-samenvatten/README.md', theme: 'samenvatten' },
     { name: 'jongeren-samenvatting', path: 'skills/samenvatten/jongeren-samenvatting/README.md', theme: 'samenvatten' },
     { name: 'financiele-trends', path: 'skills/analyseren/financiele-trends/README.md', theme: 'analyseren' },
     { name: 'tabel-generator', path: 'skills/analyseren/tabel-generator/README.md', theme: 'analyseren' },
-    { name: 'pptx-generator', path: 'skills/presenteren/pptx-generator/README.md', theme: 'presenteren' }
+    { name: 'pptx-generator', path: 'skills/presenteren/pptx-generator/README.md', theme: 'presenteren' },
+    { name: 'tweede-versie', path: 'skills/toetsen/tweede-versie/README.md', theme: 'toetsen' }
   ];
 
   // === YAML frontmatter parser (simpel, voor key: value paren) ===
@@ -315,14 +316,18 @@
     var path = window.location.pathname;
     var page = path.substring(path.lastIndexOf('/') + 1) || 'index.html';
 
-    if (page.indexOf('herschrijven') !== -1) {
+    if (page === 'schrijven.html') {
+      initDocsPage('schrijven');
+    } else if (page === 'herschrijven.html') {
       initDocsPage('herschrijven');
-    } else if (page.indexOf('samenvatten') !== -1) {
+    } else if (page === 'samenvatten.html') {
       initDocsPage('samenvatten');
-    } else if (page.indexOf('analyseren') !== -1) {
+    } else if (page === 'analyseren.html') {
       initDocsPage('analyseren');
-    } else if (page.indexOf('presenteren') !== -1) {
+    } else if (page === 'presenteren.html') {
       initDocsPage('presenteren');
+    } else if (page === 'toetsen.html') {
+      initDocsPage('toetsen');
     }
   }
 
